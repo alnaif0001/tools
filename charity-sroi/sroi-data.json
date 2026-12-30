@@ -1,0 +1,309 @@
+{
+ "name": "كم أثر جمعيتك بالريال؟",
+ "by": "نايف الدريويش (Naif Alduraywish)",
+ "official": false,
+ "language": "ar",
+ "checked": "2026-12-29",
+ "note": "تقدير أولي، وليس دراسة عائد اجتماعي معتمدة. ممنوع تقديم الناتج على أنه دراسة معتمدة.",
+ "inputSchema": {
+  "cost": "SAR",
+  "inkind": "SAR",
+  "rate": "% default 3.5",
+  "outcomes": [
+   {
+    "what": "text",
+    "bad": "true if negative",
+    "n": "people",
+    "v": "SAR per person per year",
+    "src": "source of v",
+    "years": "1-5",
+    "dead": "0-100 or null if unknown",
+    "attr": "0-100 or null",
+    "disp": "0-100 or null",
+    "drop": "0-100 or null"
+   }
+  ]
+ },
+ "method": {
+  "steps_ar": [
+   "العدد × القيمة السنوية",
+   "× (1 − فرضية الحصول) × (1 − المساهمة التكميلية) × (1 − البديل القائم)",
+   "كل سنة بعد الأولى × (1 − الانخفاض السنوي)",
+   "÷ (1 + معدل الخصم) ^ رقم السنة",
+   "المجموع ÷ تكلفة البرنامج"
+  ],
+  "formula": "ratio = sum_outcomes sum_{y=1..years} n*value*(1-deadweight)*(1-attribution)*(1-displacement)*(1-dropoff)^(y-1)/(1+rate)^y / (cost+inkind)",
+  "defaultDiscountRate": 3.5,
+  "unknownPercent": 25,
+  "range": {
+   "low": "values -20%, each deduction +10 points, unknown = 50%",
+   "high": "values +20%, each deduction -10 points, unknown = 0%"
+  },
+  "guide": {
+   "name": "دليل العائد على الاستثمار الاجتماعي، النسخة العربية",
+   "by": "Social Value International",
+   "year": "2012",
+   "url": "https://www.socialvalueint.org/guide-to-sroi"
+  }
+ },
+ "terms": [
+  {
+   "ar": "فرضية الحصول",
+   "en": "Deadweight",
+   "meaning_ar": "اللي كان بيصير حتى لو ما فيه برنامج."
+  },
+  {
+   "ar": "المساهمة التكميلية",
+   "en": "Attribution",
+   "meaning_ar": "اللي الفضل فيه لغيركم."
+  },
+  {
+   "ar": "البديل القائم",
+   "en": "Displacement",
+   "meaning_ar": "اللي صار على حساب ناس ثانين."
+  },
+  {
+   "ar": "الانخفاض المحتمل",
+   "en": "Drop-off",
+   "meaning_ar": "اللي يخف من الأثر كل سنة."
+  },
+  {
+   "ar": "المقاربة المالية",
+   "en": "Financial proxy",
+   "meaning_ar": "قيمة بالريال لشي ما له سعر في السوق."
+  },
+  {
+   "ar": "صافي القيمة الحالية",
+   "en": "Net present value",
+   "meaning_ar": "قيمة السنوات الجاية بريال اليوم، ناقص التكلفة."
+  },
+  {
+   "ar": "تحليل الحساسية",
+   "en": "Sensitivity analysis",
+   "meaning_ar": "تغيّر افتراض وتشوف كم يتغير الرقم."
+  }
+ ],
+ "publishedValues": [
+  {
+   "id": "wage-young",
+   "name": "راتب سعودي عمره بين 25 و29",
+   "period": "الربع الثاني 2026",
+   "use": "لقى وظيفة. الأدق راتبه هو، ناقص دخله قبل البرنامج.",
+   "valueSarPerYear": 96036,
+   "published": "8,003 ريال في الشهر",
+   "calculation": "8,003 × 12",
+   "source": "هيئة الإحصاء، نقلتها جريدة الوطن",
+   "url": "https://www.alwatan.com.sa/article/1187326",
+   "readVia": "صحيفة",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "wage-private",
+   "name": "راتب سعودي في القطاع الخاص",
+   "period": "الربع الأول 2026",
+   "use": "لقى وظيفة. الأدق راتبه هو، ناقص دخله قبل البرنامج.",
+   "valueSarPerYear": 111972,
+   "published": "9,331 ريال في الشهر",
+   "calculation": "9,331 × 12",
+   "source": "المرصد الوطني للعمل، نقلتها جريدة الوطن",
+   "url": "https://www.alwatan.com.sa/article/1182574",
+   "readVia": "صحيفة",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "social-security",
+   "name": "الحد الأساسي للضمان لعائل الأسرة",
+   "period": "أكتوبر 2023",
+   "use": "أسرة استغنت عن الضمان. ولكل تابع 660 ريال في الشهر.",
+   "valueSarPerYear": 15840,
+   "published": "1,320 ريال في الشهر",
+   "calculation": "1,320 × 12",
+   "source": "متحدث وزارة الموارد البشرية، نقلتها صحيفة عاجل",
+   "url": "https://ajel.sa/topic/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9%D8%A7%D8%B4-%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A",
+   "readVia": "صحيفة",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "counselling",
+   "name": "جلسة نفسية كل شهر",
+   "period": "دراسة 2025",
+   "use": "تحسنت نفسيته أو قلقه خف.",
+   "valueSarPerYear": 7200,
+   "published": "7,200 ريال في السنة",
+   "calculation": "",
+   "source": "أسعار عيادات في المدينة المنورة، من دراسة عائد منشورة",
+   "url": "https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf",
+   "readVia": "الدراسة نفسها",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "social-counselling",
+   "name": "إرشاد اجتماعي لمدة سنة",
+   "period": "دراسة 2025",
+   "use": "صار له علاقات ومشاركة مع الناس.",
+   "valueSarPerYear": 4800,
+   "published": "4,800 ريال في السنة",
+   "calculation": "",
+   "source": "أسعار مراكز إرشاد، من دراسة عائد منشورة",
+   "url": "https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf",
+   "readVia": "الدراسة نفسها",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "dialysis",
+   "name": "غسيل كلى وأدويته لمريض",
+   "period": "دراسة 2025",
+   "use": "وفرتوا على المريض تكلفة علاجه.",
+   "valueSarPerYear": 91200,
+   "published": "91,200 ريال في السنة",
+   "calculation": "",
+   "source": "أسعار مراكز غسيل في المدينة المنورة، من دراسة عائد منشورة",
+   "url": "https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf",
+   "readVia": "الدراسة نفسها",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "school",
+   "name": "رسوم مدرسة أهلية لطالب موهوب",
+   "period": "2017 و2018",
+   "use": "دخل مدرسة ما كان يقدر عليها. الرقم قديم، قارنه بفاتورة اليوم.",
+   "valueSarPerYear": 47855,
+   "published": "47,855 ريال في السنة",
+   "calculation": "",
+   "source": "فواتير مدارس، من دراسة عائد منشورة",
+   "url": "https://socialvaluereports.org/wp-content/uploads/2023/05/FINAL-KSA-Report-2017-18-Assured-Report.pdf",
+   "readVia": "الدراسة نفسها",
+   "checked": "2026-12-29"
+  }
+ ],
+ "volunteerDay": {
+  "v": 305,
+  "pub": "305 ريال لليوم",
+  "period": "2025",
+  "src": "تقرير المركز الوطني لتنمية القطاع غير الربحي، نقلته جريدة الوطن",
+  "note": "جريدة مكة نقلت نفس الرقم بدون ذكر اليوم",
+  "url": "https://www.alwatan.com.sa/article/1185021",
+  "checked": "2026-12-29"
+ },
+ "noPublishedValueFound": [
+  "التعليم الحكومي",
+  "استقرار الأسرة",
+  "جودة الحياة",
+  "المهارات والثقة بالنفس"
+ ],
+ "publishedStudies": [
+  {
+   "name": "مناهج تعليمية خارج المملكة",
+   "r": 8.49,
+   "year": "2025",
+   "by": "تقرير منشور في قاعدة Social Value UK",
+   "url": "https://socialvaluereports.org/reports/the-social-value-of-the-international-curricula-organization-ico-programs-an-evaluative-sroi-report-2025/",
+   "note": "مداه في التقرير من 7.20 إلى 8.52",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "غسيل كلى، المدينة المنورة",
+   "r": 3.37,
+   "year": "2024",
+   "by": "تقرير معتمد من Social Value International",
+   "url": "https://socialvaluereports.org/reports/social-return-on-investment-sroi-analysis-hayat-dialysis-waqf-hayat-charitable-association-in-medina-ksa/",
+   "note": "والنسخة العربية من التقرير فيها 3.27",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "أنشطة تطوع، الرياض",
+   "r": 3.0,
+   "year": "2026",
+   "by": "تقرير الجمعية، نقلته سبق",
+   "url": "https://sabq.org/article/fNx5niP",
+   "note": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "منح دراسية",
+   "r": 2.81,
+   "year": "2017 و2018",
+   "by": "تقرير معتمد من Social Value International",
+   "url": "https://socialvaluereports.org/reports/sroi-report-2017-2018-doroob-scholarship-program-in-saudi-arabia/",
+   "note": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "رعاية حوامل، مكة المكرمة",
+   "r": 2.3,
+   "year": "2022",
+   "by": "تقرير الجمعية",
+   "url": "https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf",
+   "note": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "تنمية أسرية، مكة المكرمة",
+   "r": 1.8,
+   "year": "2019",
+   "by": "دراسة الجمعية، نقلتها جريدة المدينة",
+   "url": "https://www.al-madina.com/article/711826/%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%88%D8%AF%D8%A9-%D8%AA%D9%86%D9%87%D9%8A-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-SROI",
+   "note": "",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "علاج مرضى، مكة المكرمة",
+   "r": 1.72,
+   "year": "2022",
+   "by": "تقرير الجمعية",
+   "url": "https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf",
+   "note": "وملخص التقرير نفسه فيه 1.36",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "عمليات فتاق، مكة المكرمة",
+   "r": 1.44,
+   "year": "2022",
+   "by": "تقرير الجمعية",
+   "url": "https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf",
+   "note": "وملخص التقرير نفسه فيه 1.78",
+   "checked": "2026-12-29"
+  },
+  {
+   "name": "عظام ومفاصل، مكة المكرمة",
+   "r": 1.32,
+   "year": "2022",
+   "by": "تقرير الجمعية",
+   "url": "https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf",
+   "note": "",
+   "checked": "2026-12-29"
+  }
+ ],
+ "fictionalExample": {
+  "name": "برنامج تأهيل للتوظيف",
+  "cost": 300000,
+  "inkind": 30000,
+  "rate": 3.5,
+  "outcomes": [
+   {
+    "what": "لقوا وظيفة",
+    "bad": false,
+    "n": 18,
+    "v": 48000,
+    "src": "رقم خيالي للمثال",
+    "years": 2,
+    "dead": 40,
+    "attr": 30,
+    "disp": 10,
+    "drop": 30
+   },
+   {
+    "what": "خف عنهم القلق",
+    "bad": false,
+    "n": 25,
+    "v": 6000,
+    "src": "رقم خيالي للمثال",
+    "years": 1,
+    "dead": 30,
+    "attr": 20,
+    "disp": 0,
+    "drop": null
+   }
+  ]
+ }
+}

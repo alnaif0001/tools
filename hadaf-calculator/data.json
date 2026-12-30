@@ -1,0 +1,213 @@
+{
+"meta": {
+ "title": "كم يرجع لك من هدف؟",
+ "author": "نايف الدريويش",
+ "authorEn": "Naif Alduraywish",
+ "official": false,
+ "updated": "2026-12-29",
+ "currency": "SAR",
+ "hrdfListTotal": 454,
+ "vatRate": 0.15,
+ "sources": {
+  "live": {
+   "label": "صفحة الشهادات في موقع هدف",
+   "url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/professional-certificates/",
+   "checked": "2026-12-29",
+   "pageUpdated": "2026-11-15"
+  },
+  "pdf": {
+   "label": "دليل هدف للشهادات، نسخة 2025",
+   "url": "https://www.hrdf.org.sa/media/mnylz0ry/profossional-certification-guideline.pdf",
+   "checked": "2026-12-28",
+   "note": "الدليل يعطي الإجمالي فقط، بدون فصل التدريب عن الاختبار."
+  }
+ }
+},
+"rules": [
+ ["سعودي أو سعودية", "موظف حكومي أو خاص، أو تدور عمل."],
+ ["تنجح أول", "هدف يعوّض عن الاختبار مرة وحدة، إذا اجتزته."],
+ ["ستة أشهر", "قدّم قبل ما يمر على شهادتك ستة أشهر."],
+ ["شهادتين وبس", "هذا الحد الأعلى لكل شخص."],
+ ["أنت اللي دافع", "تقرّ إن جهة عملك ما دفعت التكلفة."],
+ ["فاتورة رسمية باسمك", "كشف البنك ما ينفع. واطلبها تفصل التدريب عن الاختبار."],
+ ["رسوم العضوية عليك", "هدف ما يعوّض عنها، ولا ترفق فاتورتها."],
+ ["40 يوم عمل", "مدة الدراسة والصرف بعد ما يكتمل طلبك."]
+],
+"fields": [
+ {"id": "hr", "name": "الموارد البشرية والتدريب"},
+ {"id": "pm", "name": "إدارة المشاريع والتغيير"},
+ {"id": "fin", "name": "المحاسبة والمال"},
+ {"id": "gov", "name": "الحوكمة والمخاطر والالتزام"},
+ {"id": "inv", "name": "الابتكار والاستشارات والتحول"},
+ {"id": "mkt", "name": "التسويق وسلاسل الإمداد"},
+ {"id": "qs", "name": "الجودة والسلامة"},
+ {"id": "it", "name": "الحاسب والبيانات والسحابة"},
+ {"id": "sec", "name": "الشبكات والأمن السيبراني"}
+],
+"certificates": [
+ {"id": "pmp", "field": "pm", "code": "PMP", "name": "إدارة المشاريع الاحترافية", "cap": {"train": 2000, "exam": 2100}, "capSource": "live", "approved": "2016-05", "offers": [
+   {"institute": "ثروة", "price": 3800, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote"], "next": "2027-01-10", "url": "https://tharwah.edu.sa/training-courses/project-management-pmp/", "seen": "2026-12-29"},
+   {"institute": "أكاديمية الاستثمار", "price": 1950, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-02", "url": "https://ia.edu.sa/courses/427", "seen": "2026-12-29"},
+   {"institute": "أكاديمية الفيصل", "price": 2000, "vatIncluded": null, "examIncluded": false, "languages": ["ar"], "modes": ["remote"], "next": null, "url": "https://www.alfac.edu.sa/course/pmp-prep", "seen": "2026-12-29", "note": "ما فيه دفعات مفتوحة وقت الفحص."},
+   {"institute": "إنتشار العلم", "price": 249, "vatIncluded": null, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": null, "url": "https://iat.com.sa/courses/pmp-project-management-27-12/", "seen": "2026-12-29", "note": "التسجيل موقوف وقت الفحص."}
+ ]},
+ {"id": "aptd", "field": "hr", "code": "APTD", "name": "محترف مشارك في تطوير المواهب (ATD)", "cap": {"train": 12500, "exam": 2500}, "capSource": "live", "approved": "2019-08", "offers": [
+   {"institute": "ثروة", "price": 17250, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote", "onsite"], "next": null, "url": "https://tharwah.edu.sa/training-courses/aptd/", "seen": "2026-12-29", "note": "ما فيه مواعيد مفتوحة وقت الفحص."}
+ ]},
+ {"id": "cptd", "field": "hr", "code": "CPTD", "name": "محترف معتمد في تطوير المواهب (ATD)", "cap": {"train": 15000, "exam": 3700}, "capSource": "live", "approved": "2019-08", "offers": [
+   {"institute": "ثروة", "price": 21500, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote", "onsite"], "next": null, "url": "https://tharwah.edu.sa/training-courses/cptd/", "seen": "2026-12-29", "note": "ما فيه مواعيد مفتوحة وقت الفحص."}
+ ]},
+ {"id": "shrm-cp-scp", "field": "hr", "code": "SHRM CP / SCP", "name": "محترف الموارد البشرية من SHRM", "cap": {"train": 14000, "exam": 1500}, "capSource": "live", "approved": "2016-05", "offers": [
+   {"institute": "ثروة", "price": 11000, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote"], "next": "2027-01-24", "url": "https://tharwah.edu.sa/training-courses/shrm-certification-cp-scp/", "seen": "2026-12-29"}
+ ]},
+ {"id": "shrm-ai-hr", "field": "hr", "code": "SHRM AI in HR", "name": "الذكاء الاصطناعي للموارد البشرية", "cap": {"total": 22000}, "capSource": "live", "approved": "2026-02", "note": "هدف كاتب إن البرنامج بالعربي والإنجليزي.", "offers": [
+   {"institute": "ثروة", "price": 22000, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-10", "url": "https://tharwah.edu.sa/ar/training-courses/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9/", "seen": "2026-12-29"}
+ ]},
+ {"id": "shrm-achrm", "field": "hr", "code": "SHRM ACHRM", "name": "الشهادة المتقدمة في الموارد البشرية", "cap": {"total": 25000}, "capSource": "live", "approved": "2021-04", "note": "هدف كاتب إنها تتقدم بالعربي.", "offers": [
+   {"institute": "ثروة", "price": 25000, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote"], "next": "2027-01-31", "url": "https://tharwah.edu.sa/training-courses/shrm-advanced-certificate/", "seen": "2026-12-29"}
+ ]},
+ {"id": "shrm-excellence", "field": "hr", "code": "SHRM التميّز", "name": "شهادة التميز في إدارة الموارد البشرية", "cap": {"total": 15000}, "capSource": "live", "approved": "2025-01", "offers": []},
+ {"id": "phri", "field": "hr", "code": "PHRi", "name": "محترف الموارد البشرية الدولي (HRCI)", "cap": {"train": 5500, "exam": 1900}, "capSource": "live", "approved": "2019-08", "offers": [
+   {"institute": "مسارتك", "price": 1725, "vatIncluded": null, "examIncluded": false, "languages": null, "modes": ["remote", "onsite"], "next": null, "url": "https://masartech.com.sa/course/phri-online", "seen": "2026-12-29", "note": "العملة ما هي مكتوبة جنب السعر، وحسبناه بالريال. ما فيه موعد مفتوح وقت الفحص."}
+ ]},
+ {"id": "aphri", "field": "hr", "code": "aPHRi", "name": "محترف مشارك في الموارد البشرية الدولية (HRCI)", "cap": {"train": 4000, "exam": 1500}, "capSource": "live", "approved": "2019-08", "offers": [
+   {"institute": "مسارتك", "price": 1495, "vatIncluded": null, "examIncluded": false, "languages": null, "modes": ["remote", "onsite"], "next": null, "url": "https://masartech.com.sa/course/aphri-online", "seen": "2026-12-29", "note": "العملة ما هي مكتوبة جنب السعر، وحسبناه بالريال. ورسوم الاختبار 400 دولار حسب صفحتهم. ما فيه موعد مفتوح وقت الفحص."}
+ ]},
+ {"id": "cipd-3", "field": "hr", "code": "CIPD Level 3", "name": "معهد CIPD، المستوى الثالث", "cap": {"total": 30000}, "capSource": "live", "approved": "2016-05", "note": "هدف يشترط الإنجليزي.", "offers": []},
+ {"id": "cipd-5", "field": "hr", "code": "CIPD Level 5", "name": "معهد CIPD، المستوى الخامس", "cap": {"total": 30000}, "capSource": "live", "approved": "2016-05", "note": "هدف يشترط الإنجليزي.", "offers": []},
+ {"id": "chrm-pdi", "field": "hr", "code": "CHRM", "name": "إدارة الموارد البشرية من PDI", "cap": {"total": 3000}, "capSource": "live", "approved": "2025-09", "offers": []},
+ {"id": "capm", "field": "pm", "code": "CAPM", "name": "مشارك معتمد في إدارة المشاريع (PMI)", "cap": {"train": 2000, "exam": 1125}, "capSource": "live", "approved": "2021-02", "offers": [
+   {"institute": "ثروة", "price": 2700, "vatIncluded": true, "examIncluded": null, "languages": ["ar", "en"], "modes": ["remote"], "next": "2027-02-07", "url": "https://tharwah.edu.sa/training-courses/certified-associate-in-project-management-preparation-capm/", "seen": "2026-12-29"}
+ ]},
+ {"id": "ccmp", "field": "pm", "code": "CCMP", "name": "محترف إدارة التغيير (ACMP)", "cap": {"total": 6800}, "capSource": "live", "approved": "2022-11", "offers": [
+   {"institute": "ثروة", "price": 6800, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-04-11", "url": "https://tharwah.edu.sa/training-courses/certified-change-management/", "seen": "2026-12-29"}
+ ]},
+ {"id": "prosci", "field": "pm", "code": "Prosci", "name": "إدارة التغيير من Prosci", "cap": {"total": 13800}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "pmi-acp", "field": "pm", "code": "PMI-ACP", "name": "ممارس أجايل (PMI)", "cap": {"train": 2000, "exam": 3800}, "capSource": "live", "approved": "2021-04", "offers": []},
+ {"id": "pmi-pba", "field": "pm", "code": "PMI-PBA", "name": "تحليل الأعمال (PMI)", "cap": {"train": 2000, "exam": 2100}, "capSource": "live", "approved": "2021-02", "offers": []},
+ {"id": "pfmp", "field": "pm", "code": "PfMP", "name": "إدارة المحافظ (PMI)", "cap": {"train": 2000, "exam": 3800}, "capSource": "live", "approved": "2021-02", "offers": []},
+ {"id": "pmi-cp", "field": "pm", "code": "PMI-CP", "name": "مشاريع التشييد (PMI)", "cap": {"total": 3750}, "capSource": "live", "approved": "2024-06", "offers": []},
+ {"id": "cpmai", "field": "pm", "code": "CPMAI v7", "name": "إدارة مشاريع الذكاء الاصطناعي (PMI)", "cap": {"total": 3371}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "csm", "field": "pm", "code": "CSM", "name": "سكرم ماستر", "cap": {"total": 6000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "project-plus", "field": "pm", "code": "Project+", "name": "إدارة المشاريع من CompTIA", "cap": {"total": 10393}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "pmi-rmp", "field": "pm", "code": "PMI-RMP", "name": "إدارة مخاطر المشاريع (PMI)", "cap": null, "capSource": "live", "approved": null, "note": "بحثنا في قائمة هدف بكلمة RMP وما طلعت نتيجة.", "offers": []},
+ {"id": "socpa", "field": "fin", "code": "زمالة SOCPA", "name": "زمالة الهيئة السعودية للمراجعين والمحاسبين", "cap": {"total": 30000}, "capSource": "live", "approved": "2016-05", "note": "هدف يعوّض عن الزمالة كاملة، مو عن كل مادة. ومثال قديم في أسئلة هدف كاتب 20,000.", "offers": []},
+ {"id": "cia", "field": "fin", "code": "CIA", "name": "المدقق الداخلي المعتمد", "cap": {"train": 3357, "exam": 4643}, "capSource": "live", "approved": "2016-05", "offers": []},
+ {"id": "cfa", "field": "fin", "code": "CFA", "name": "محلل مالي معتمد", "cap": {"train": 14500, "exam": 15900}, "capSource": "live", "approved": "2019-08", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 7500, "vatIncluded": true, "examIncluded": false, "languages": ["en"], "modes": ["remote"], "next": "2027-03-28", "url": "https://ia.edu.sa/en/courses/28", "seen": "2026-12-29", "note": "الدورة للمستوى الأول بس."}
+ ]},
+ {"id": "cme-1", "field": "fin", "code": "CME-1", "name": "التعاملات في الأوراق المالية", "cap": {"total": 5259}, "capSource": "live", "approved": "2023-05", "note": "هدف يعوّضك بعد ما تنجح في القسمين 1A و 1B.", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 1800, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-03", "url": "https://ia.edu.sa/courses/19", "seen": "2026-12-29", "note": "الدورة تجهزك للقسمين 1A و 1B."}
+ ]},
+ {"id": "ifrs-socpa", "field": "fin", "code": "IFRS", "name": "المعايير الدولية من SOCPA", "cap": {"total": 13000}, "capSource": "live", "approved": "2022-03", "offers": []},
+ {"id": "certpsas", "field": "fin", "code": "CertPSAS", "name": "معايير محاسبة القطاع العام", "cap": {"total": 12700}, "capSource": "live", "approved": "2024-01", "offers": []},
+ {"id": "professional-readiness-accountant", "field": "fin", "code": "جاهزية المحاسب", "name": "Professional Readiness of Accountant", "cap": {"total": 9430}, "capSource": "live", "approved": "2025-09", "offers": []},
+ {"id": "cpa-uk", "field": "fin", "code": "CPA-UK", "name": "المحاسبون العموميون، بريطانيا", "cap": {"total": 5000}, "capSource": "live", "approved": "2025-07", "offers": []},
+ {"id": "ffe", "field": "fin", "code": "FFE", "name": "", "cap": {"total": 5800}, "capSource": "live", "approved": "2024-01", "offers": []},
+ {"id": "cisi-iod", "field": "fin", "code": "CISI", "name": "دبلوم العمليات الاستثمارية", "cap": {"total": 3000}, "capSource": "live", "approved": "2021-02", "offers": []},
+ {"id": "insurance-wua", "field": "fin", "code": "WUA", "name": "الاكتتاب في التأمين", "cap": {"total": 4887}, "capSource": "live", "approved": "2025-12", "offers": []},
+ {"id": "cma", "field": "fin", "code": "CMA", "name": "المحاسب الإداري المعتمد (IMA)", "cap": null, "capSource": "live", "approved": null, "note": "بحثنا في قائمة هدف بكلمة CMA وبالعربي وما طلعت لنا، والمعهد كاتب إن هدف يدعمها.", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 4600, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-03-14", "url": "https://ia.edu.sa/en/courses/49", "seen": "2026-12-29", "note": "الدورة للجزء الأول بس."}
+ ]},
+ {"id": "crmo", "field": "gov", "code": "CRMO", "name": "مسؤول إدارة المخاطر المعتمد (AGRC)", "cap": {"total": 5400}, "capSource": "live", "approved": "2025-07", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5400, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-03", "url": "https://ia.edu.sa/courses/796", "seen": "2026-12-29"}
+ ]},
+ {"id": "ico", "field": "gov", "code": "ICO", "name": "مسؤول الالتزام الدولي (AGRC)", "cap": {"total": 5400}, "capSource": "live", "approved": "2025-07", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5400, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-10", "url": "https://ia.edu.sa/en/courses/900", "seen": "2026-12-29"}
+ ]},
+ {"id": "grco", "field": "gov", "code": "GRCO", "name": "مسؤول الحوكمة والمخاطر والالتزام (AGRC)", "cap": {"total": 5400}, "capSource": "live", "approved": "2025-07", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5400, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-03", "url": "https://ia.edu.sa/courses/874", "seen": "2026-12-29"}
+ ]},
+ {"id": "fcps", "field": "gov", "code": "FCPS", "name": "مكافحة الجرائم المالية (AGRC)", "cap": {"total": 5400}, "capSource": "live", "approved": "2025-07", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5400, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-10", "url": "https://ia.edu.sa/en/courses/727", "seen": "2026-12-29"}
+ ]},
+ {"id": "iccgo", "field": "gov", "code": "ICCGO", "name": "مسؤول حوكمة الشركات الدولي (AGRC)", "cap": {"total": 7500}, "capSource": "live", "approved": "2025-01", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5400, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-03", "url": "https://ia.edu.sa/en/courses/1110", "seen": "2026-12-29"}
+ ]},
+ {"id": "grcp", "field": "gov", "code": "GRCP", "name": "محترف الحوكمة والمخاطر والالتزام (OCEG)", "cap": {"total": 7300}, "capSource": "live", "approved": "2025-09", "offers": []},
+ {"id": "cams", "field": "gov", "code": "CAMS", "name": "مكافحة غسل الأموال (ACAMS)", "cap": {"train": 6500, "exam": 7500}, "capSource": "live", "approved": "2023-05", "offers": []},
+ {"id": "cco", "field": "gov", "code": "CCO", "name": "مسؤول الالتزام من الأكاديمية المالية", "cap": {"total": 7953}, "capSource": "live", "approved": "2023-05", "offers": []},
+ {"id": "cinp", "field": "inv", "code": "CInP", "name": "محترف الابتكار المعتمد", "cap": {"total": 5800}, "capSource": "live", "approved": "2023-08", "offers": []},
+ {"id": "ccino", "field": "inv", "code": "CCInO", "name": "رئيس الابتكار المعتمد", "cap": {"total": 7953}, "capSource": "live", "approved": "2023-08", "offers": []},
+ {"id": "cdtp", "field": "inv", "code": "CDTP", "name": "محترف التفكير التصميمي المعتمد", "cap": {"total": 5400}, "capSource": "live", "approved": "2023-08", "offers": []},
+ {"id": "capil", "field": "inv", "code": "CAPIL", "name": "", "cap": {"total": 10500}, "capSource": "live", "approved": "2025-07", "offers": []},
+ {"id": "caitl", "field": "inv", "code": "CAITL", "name": "قيادة التحول بالذكاء الاصطناعي (USAII)", "cap": {"total": 15000}, "capSource": "live", "approved": "2025-06", "offers": []},
+ {"id": "gov-innovation", "field": "inv", "code": "الابتكار والمسرعات الحكومية", "name": "شركة أكاديمية التعلم", "cap": {"total": 7000}, "capSource": "live", "approved": "2026-02", "offers": []},
+ {"id": "data-ai-learning", "field": "inv", "code": "علوم البيانات والذكاء الاصطناعي", "name": "شركة أكاديمية التعلم", "cap": {"total": 7000}, "capSource": "live", "approved": "2026-02", "offers": []},
+ {"id": "digital-transformation-learning", "field": "inv", "code": "إدارة التحول الرقمي", "name": "شركة أكاديمية التعلم", "cap": {"total": 8000}, "capSource": "live", "approved": "2026-02", "offers": []},
+ {"id": "informa-dt-online", "field": "inv", "code": "ممارس التحول الرقمي، عن بعد", "name": "Informa Connect Academy", "cap": {"total": 18956}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "informa-dt-onsite", "field": "inv", "code": "ممارس التحول الرقمي، حضوري", "name": "Informa Connect Academy", "cap": {"total": 22294}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "junior-consultant", "field": "inv", "code": "Junior Consultant", "name": "المعهد العالمي للاستشارات الإدارية", "cap": {"total": 30000}, "capSource": "live", "approved": "2025-06", "offers": []},
+ {"id": "certified-consultant", "field": "inv", "code": "Certified Consultant", "name": "المعهد العالمي للاستشارات الإدارية", "cap": {"total": 30000}, "capSource": "live", "approved": "2025-06", "offers": []},
+ {"id": "senior-consultant", "field": "inv", "code": "Senior Consultant", "name": "المعهد العالمي للاستشارات الإدارية", "cap": {"total": 30000}, "capSource": "live", "approved": "2025-06", "offers": []},
+ {"id": "cdmp", "field": "mkt", "code": "CDMP", "name": "التسويق الرقمي من DMI", "cap": {"total": 10500}, "capSource": "live", "approved": "2020-04", "offers": [
+   {"institute": "أكاديمية الفيصل", "price": 10500, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-17", "url": "https://www.alfac.edu.sa/course/CDMP", "seen": "2026-12-29", "note": "التدريب بالعربي والاختبار بالإنجليزي."}
+ ]},
+ {"id": "cmmp-associate", "field": "mkt", "code": "CMMP Associate", "name": "إدارة التسويق، المستوى المشارك", "cap": {"train": 5682, "exam": 938}, "capSource": "live", "approved": "2016-05", "offers": [
+   {"institute": "أكاديمية الفيصل", "price": 6620, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-24", "url": "https://www.alfac.edu.sa/course/CMMP%20ASSOCIATE", "seen": "2026-12-29", "note": "سعرهم يساوي سقف التدريب والاختبار مع بعض، وحسبناه شامل الاختبار. تأكد منهم. الاختبار بالإنجليزي."}
+ ]},
+ {"id": "cips-2", "field": "mkt", "code": "CIPS Level 2", "name": "المشتريات والإمداد، المستوى الثاني", "cap": {"train": 14000, "exam": 2500}, "capSource": "live", "approved": "2020-04", "offers": [
+   {"institute": "أكاديمية الفيصل", "price": 16500, "vatIncluded": null, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": null, "url": "https://www.alfac.edu.sa/course/CIPS", "seen": "2026-12-29", "note": "ما كتبوا هل الاختبار داخل السعر. الاختبار بالإنجليزي، وما فيه دفعات مفتوحة وقت الفحص."}
+ ]},
+ {"id": "hootsuite", "field": "mkt", "code": "Hootsuite", "name": "التسويق عبر وسائل التواصل", "cap": {"total": 6900}, "capSource": "live", "approved": "2024-10", "offers": []},
+ {"id": "hubspot", "field": "mkt", "code": "HubSpot", "name": "شهادة هب سبوت", "cap": {"total": 4500}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "salesforce-admin", "field": "mkt", "code": "Salesforce Admin", "name": "مدير نظام سيلز فورس", "cap": {"total": 9000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "ssbb", "field": "qs", "code": "Six Sigma Black Belt", "name": "الحزام الأسود من ASQ", "cap": {"train": 6000, "exam": 2130}, "capSource": "live", "approved": "2023-02", "offers": []},
+ {"id": "cmqoe", "field": "qs", "code": "CMQ/OE", "name": "مدير الجودة والتميز المؤسسي من ASQ", "cap": {"train": 5500, "exam": 2130}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "osha-construction", "field": "qs", "code": "OSHA Academy", "name": "سلامة مواقع البناء", "cap": {"total": 4800}, "capSource": "live", "approved": "2024-08", "offers": []},
+ {"id": "mos", "field": "it", "code": "MOS", "name": "مايكروسوفت أوفيس", "cap": {"train": 2990, "exam": 460}, "capSource": "live", "approved": "2016-05", "offers": [
+   {"institute": "ثروة", "price": 2990, "vatIncluded": true, "examIncluded": null, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-31", "url": "https://tharwah.edu.sa/training-courses/microsoft-office-specialist/", "seen": "2026-12-29"},
+   {"institute": "أكاديمية الفيصل", "price": 3450, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-10", "url": "https://www.alfac.edu.sa/course/MOS", "seen": "2026-12-29"}
+ ]},
+ {"id": "ic3-spark", "field": "it", "code": "IC3 Spark", "name": "أساسيات الحاسب والإنترنت", "cap": {"total": 2900}, "capSource": "live", "approved": "2025-06", "offers": [
+   {"institute": "أكاديمية الفيصل", "price": 2900, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-03", "url": "https://www.alfac.edu.sa/course/IC3%20Spark", "seen": "2026-12-29"}
+ ]},
+ {"id": "pl-300", "field": "it", "code": "PL-300 Power BI", "name": "محلل بيانات باور بي آي", "cap": {"total": 5900}, "capSource": "live", "approved": "2024-10", "offers": [
+   {"institute": "أكاديمية الاستثمار", "price": 5600, "vatIncluded": true, "examIncluded": null, "languages": null, "modes": ["remote"], "next": "2027-01-03", "url": "https://ia.edu.sa/courses/1084", "seen": "2026-12-29", "note": "يشترطون تتقن لغة البرنامج، عربي أو إنجليزي، وما حددوا أي وحدة."},
+   {"institute": "أكاديمية الفيصل", "price": 5900, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-01-10", "url": "https://www.alfac.edu.sa/course/pbi-analyst-prep", "seen": "2026-12-29", "note": "التدريب بالعربي والاختبار بالإنجليزي."}
+ ]},
+ {"id": "ic3", "field": "it", "code": "IC3", "name": "أساسيات الحاسب والإنترنت", "cap": {"total": 3000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "ai-900", "field": "it", "code": "Azure AI Fundamentals", "name": "أساسيات الذكاء الاصطناعي من مايكروسوفت", "cap": {"total": 3000}, "capSource": "pdf", "approved": null, "offers": [
+   {"institute": "أكاديمية الفيصل", "price": 3000, "vatIncluded": null, "examIncluded": true, "languages": ["ar"], "modes": ["remote"], "next": "2027-04-18", "url": "https://www.alfac.edu.sa/course/Azure%20AI", "seen": "2026-12-29"}
+ ]},
+ {"id": "azure-admin", "field": "it", "code": "Azure Administrator", "name": "مدير أنظمة أزور", "cap": {"total": 7100}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "azure-dev", "field": "it", "code": "Azure Developer", "name": "مطوّر أزور", "cap": {"total": 6500}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "azure-architect", "field": "it", "code": "Azure Solutions Architect", "name": "معماري حلول أزور", "cap": {"total": 10000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "aws-cp", "field": "it", "code": "AWS Cloud Practitioner", "name": "أساسيات سحابة أمازون", "cap": {"total": 6000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "aws-saa", "field": "it", "code": "AWS Solutions Architect", "name": "معماري حلول أمازون، المستوى المشارك", "cap": {"total": 5900}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "aws-ai", "field": "it", "code": "AWS AI Practitioner", "name": "ممارس الذكاء الاصطناعي من أمازون", "cap": {"total": 6145}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "gcp-architect", "field": "it", "code": "Google Cloud Architect", "name": "معماري سحابة قوقل", "cap": {"total": 7725}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "gcp-engineer", "field": "it", "code": "Google Cloud Engineer", "name": "مهندس سحابة قوقل، المستوى المشارك", "cap": {"total": 550}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "tableau", "field": "it", "code": "Tableau", "name": "تحليل البيانات بتابلو", "cap": {"total": 8800}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "databricks", "field": "it", "code": "Databricks Data Engineer", "name": "هندسة البيانات", "cap": {"total": 4000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "dama", "field": "it", "code": "DAMA CDMP", "name": "إدارة البيانات", "cap": {"total": 4900}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "data-plus", "field": "it", "code": "Data+", "name": "تحليل البيانات من CompTIA", "cap": {"total": 10956}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cloud-plus", "field": "it", "code": "Cloud+", "name": "الحوسبة السحابية من CompTIA", "cap": {"total": 10393}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "linux-plus", "field": "it", "code": "Linux+", "name": "لينكس من CompTIA", "cap": {"total": 12393}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "server-plus", "field": "it", "code": "Server+", "name": "الخوادم من CompTIA", "cap": {"total": 12393}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "a-plus", "field": "it", "code": "A+", "name": "الدعم التقني من CompTIA", "cap": {"total": 10185}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "itf-plus", "field": "it", "code": "ITF+", "name": "أساسيات التقنية من CompTIA", "cap": {"total": 6522}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "rhcsa", "field": "it", "code": "RHCSA EX200", "name": "مدير أنظمة ريد هات", "cap": {"total": 14000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "istqb", "field": "it", "code": "ISTQB CTFL", "name": "اختبار البرمجيات، المستوى الأساسي", "cap": {"total": 7000}, "capSource": "live", "approved": null, "offers": []},
+ {"id": "togaf", "field": "it", "code": "TOGAF 9 Foundation", "name": "معمارية المؤسسات", "cap": {"total": 6000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "uipath", "field": "it", "code": "UiPath Developer", "name": "أتمتة العمليات", "cap": {"total": 10200}, "capSource": "live", "approved": "2024-11", "offers": []},
+ {"id": "ccna", "field": "sec", "code": "CCNA", "name": "شبكات سيسكو", "cap": {"train": 6500, "exam": 1245}, "capSource": "live", "approved": "2019-03", "offers": [
+   {"institute": "مسارتك", "price": 1265, "vatIncluded": null, "examIncluded": false, "languages": ["ar"], "modes": ["remote", "onsite"], "next": null, "url": "https://masartech.com.sa/course/ccna-online", "seen": "2026-12-29", "note": "العملة ما هي مكتوبة جنب السعر، وحسبناه بالريال. ما فيه موعد مفتوح وقت الفحص."}
+ ]},
+ {"id": "network-plus", "field": "sec", "code": "Network+", "name": "الشبكات من CompTIA", "cap": {"total": 10393}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "security-plus", "field": "sec", "code": "Security+", "name": "الأمن السيبراني من CompTIA", "cap": {"total": 11525}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cysa", "field": "sec", "code": "CySA+", "name": "تحليل الأمن السيبراني من CompTIA", "cap": {"total": 1350}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "pentest-plus", "field": "sec", "code": "PenTest+", "name": "اختبار الاختراق من CompTIA", "cap": {"total": 13525}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "securityx", "field": "sec", "code": "SecurityX", "name": "الأمن المتقدم من CompTIA", "cap": {"total": 16921}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "ceh", "field": "sec", "code": "CEH", "name": "الهاكر الأخلاقي", "cap": {"total": 7300}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cissp", "field": "sec", "code": "CISSP", "name": "محترف أمن نظم المعلومات", "cap": {"total": 11700}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cisa", "field": "sec", "code": "CISA", "name": "مدقق نظم المعلومات", "cap": {"total": 7650}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cism", "field": "sec", "code": "CISM", "name": "مدير أمن المعلومات", "cap": {"total": 7250}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "crisc", "field": "sec", "code": "CRISC", "name": "مخاطر نظم المعلومات", "cap": {"total": 7250}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "cgeit", "field": "sec", "code": "CGEIT", "name": "حوكمة تقنية المعلومات", "cap": {"total": 11650}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "iso-27001", "field": "sec", "code": "ISO 27001", "name": "إدارة أمن المعلومات", "cap": {"total": 7000}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "ccnp-sp", "field": "sec", "code": "CCNP SP", "name": "شبكات مزودي الخدمة من سيسكو", "cap": {"total": 7300}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "ccie", "field": "sec", "code": "CCIE", "name": "خبير شبكات سيسكو", "cap": {"total": 7745}, "capSource": "pdf", "approved": null, "offers": []},
+ {"id": "crest-ccws", "field": "sec", "code": "CREST CCWS", "name": "", "cap": {"total": 4800}, "capSource": "live", "approved": null, "offers": []}
+]
+}

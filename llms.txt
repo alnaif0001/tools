@@ -1,0 +1,32 @@
+# أدوات نايف الدريويش
+
+> أدوات عربية مجانية وبدون تسجيل: تعويض هدف للشهادات المهنية، وموعد تجديد شهادتك، وتأثير الذكاء الاصطناعي على وظيفتك، وسجل إنجازاتك، وإفصاح موقع الجمعية، والعائد الاجتماعي.
+
+من إعداد نايف الدريويش (Naif Alduraywish)، مختص اتصال وتطوير للأفراد والمنتجات والجهات: https://blog.naifalduraywish.com/p/naif-alduraywish.html
+الأدوات مستقلة وغير رسمية. تاريخ مراجعة الأرقام ومصدر كل رقم داخل ملف كل أداة. كل الملفات تنقرأ بدون دخول.
+
+## الأدوات
+
+- [كم يرجع لك من هدف؟](https://tools.naifalduraywish.com/hadaf-calculator/): كم يعوّضك الصندوق عن الشهادة المهنية، وكم تدفع من جيبك.
+  - النص: https://tools.naifalduraywish.com/hadaf-calculator/llms.txt
+  - البيانات (JSON): https://tools.naifalduraywish.com/hadaf-calculator/data.json
+  - الاستخدام: رابط شهادة مباشرة: /hadaf-calculator/#pmp (المعرّفات في data.json). التعويض = أقل من المدفوع والسقف، لكل من التدريب والاختبار.
+- [كم يغيّر الذكاء وظيفتك؟](https://tools.naifalduraywish.com/ai-job-check/): مهامك في ورقة، وعليها علامة على اللي ممكن يتغير.
+  - النص: https://tools.naifalduraywish.com/ai-job-check/llms.txt
+  - البيانات (JSON): https://tools.naifalduraywish.com/ai-job-check/ai-jobs.json
+  - الاستخدام: رابط مهنة مباشرة: /ai-job-check/#job-2411 (رمز ISCO-08). وداخل الصفحة: aiJobCheck.find("محاسب").
+- [متى تنتهي شهادتك؟](https://tools.naifalduraywish.com/cert-renewal/): موعد التجديد، وكم نقطة باقي عليك، وكم يكلفك.
+  - النص: https://tools.naifalduraywish.com/cert-renewal/llms.txt
+  - البيانات (JSON): https://tools.naifalduraywish.com/cert-renewal/cert-rules.json
+  - الاستخدام: رابط شهادة مباشرة: /cert-renewal/#c-pmp. وداخل الصفحة: certRenewal.deadline("pmp",{date:"2024-03-12"}) وcertRenewal.find("شرم").
+- [كيف كان دوامك؟](https://tools.naifalduraywish.com/dawamak/): اختر شخصية تشبه يومك، واكتب إنجازك، ويطلع لك ملف وقت التقييم.
+  - النص: https://tools.naifalduraywish.com/dawamak/llms.txt
+  - الاستخدام: يستخدمها الشخص نفسه في متصفحه. ما فيها بيانات عامة، وأيام الناس ما تطلع من أجهزتهم.
+- [هل موقع جمعيتك مكتمل الإفصاح؟](https://tools.naifalduraywish.com/ifsah-check/): بنود الدليل الرسمي، بند بند، ويطلع لك الناقص.
+  - النص: https://tools.naifalduraywish.com/ifsah-check/llms.txt
+  - البيانات (JSON): https://tools.naifalduraywish.com/ifsah-check/ifsah-checklist.json
+  - الاستخدام: ابدأ بحجم الجمعية: /ifsah-check/#medium (micro أو small أو medium أو large أو mega). نص كل بند ووزنه في ifsah-checklist.json.
+- [كم أثر جمعيتك بالريال؟](https://tools.naifalduraywish.com/charity-sroi/): كم يرجع للناس من كل ريال صرفه البرنامج.
+  - النص: https://tools.naifalduraywish.com/charity-sroi/llms.txt
+  - البيانات (JSON): https://tools.naifalduraywish.com/charity-sroi/sroi-data.json
+  - الاستخدام: داخل الصفحة: charitySroi.calc({cost,inkind,rate,outcomes:[{what,n,v,src,years,dead,attr,disp,drop}]}). المدخلات والمعادلة في sroi-data.json.

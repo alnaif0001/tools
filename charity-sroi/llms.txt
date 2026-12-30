@@ -1,0 +1,61 @@
+# كم أثر جمعيتك بالريال؟
+
+> أداة عربية مجانية من نايف الدريويش (Naif Alduraywish) تقدّر العائد على الاستثمار الاجتماعي (SROI) لبرنامج جمعية واحد: كم رجّع كل ريال، مع المدى والافتراضات ونص للتقرير وملف إكسل. مستقلة وغير رسمية، والناتج تقدير أولي وليس دراسة معتمدة.
+
+تاريخ مراجعة الأرقام: 2026-12-29. البيانات كاملة في sroi-data.json. وداخل الصفحة: charitySroi.calc({cost,inkind,rate,outcomes:[{what,n,v,src,years,dead,attr,disp,drop}]}). النسب من 0 إلى 100، وnull يعني غير معروفة.
+
+## طريقة الحساب
+
+1. العدد × القيمة السنوية
+2. × (1 − فرضية الحصول) × (1 − المساهمة التكميلية) × (1 − البديل القائم)
+3. كل سنة بعد الأولى × (1 − الانخفاض السنوي)
+4. ÷ (1 + معدل الخصم) ^ رقم السنة
+5. المجموع ÷ تكلفة البرنامج
+
+- المعادلة: ratio = sum_outcomes sum_{y=1..years} n*value*(1-deadweight)*(1-attribution)*(1-displacement)*(1-dropoff)^(y-1)/(1+rate)^y / (cost+inkind)
+- المدى الأقل: القيم المالية −20%، وكل خصم +10 نقاط، وغير المعروف 50%. الأعلى: بالعكس، وغير المعروف صفر.
+- غير المعروف في الرقم الأساسي: 25%.
+- المرجع: دليل العائد على الاستثمار الاجتماعي، النسخة العربية، Social Value International، https://www.socialvalueint.org/guide-to-sroi
+- الحساب مطابق لمثال الدليل ولدراسة سعودية منشورة كاملة (3.27) مع 15 حالة حساسية فيها.
+
+## المصطلحات
+
+- فرضية الحصول (Deadweight): اللي كان بيصير حتى لو ما فيه برنامج.
+- المساهمة التكميلية (Attribution): اللي الفضل فيه لغيركم.
+- البديل القائم (Displacement): اللي صار على حساب ناس ثانين.
+- الانخفاض المحتمل (Drop-off): اللي يخف من الأثر كل سنة.
+- المقاربة المالية (Financial proxy): قيمة بالريال لشي ما له سعر في السوق.
+- صافي القيمة الحالية (Net present value): قيمة السنوات الجاية بريال اليوم، ناقص التكلفة.
+- تحليل الحساسية (Sensitivity analysis): تغيّر افتراض وتشوف كم يتغير الرقم.
+
+## قيم سعودية منشورة، للفرد في السنة
+
+- راتب سعودي عمره بين 25 و29: 96,036 ريال (8,003 ريال في الشهر، الربع الثاني 2026). لقى وظيفة. الأدق راتبه هو، ناقص دخله قبل البرنامج. المصدر: هيئة الإحصاء، نقلتها جريدة الوطن https://www.alwatan.com.sa/article/1187326
+- راتب سعودي في القطاع الخاص: 111,972 ريال (9,331 ريال في الشهر، الربع الأول 2026). لقى وظيفة. الأدق راتبه هو، ناقص دخله قبل البرنامج. المصدر: المرصد الوطني للعمل، نقلتها جريدة الوطن https://www.alwatan.com.sa/article/1182574
+- الحد الأساسي للضمان لعائل الأسرة: 15,840 ريال (1,320 ريال في الشهر، أكتوبر 2023). أسرة استغنت عن الضمان. ولكل تابع 660 ريال في الشهر. المصدر: متحدث وزارة الموارد البشرية، نقلتها صحيفة عاجل https://ajel.sa/topic/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9%D8%A7%D8%B4-%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A
+- جلسة نفسية كل شهر: 7,200 ريال (7,200 ريال في السنة، دراسة 2025). تحسنت نفسيته أو قلقه خف. المصدر: أسعار عيادات في المدينة المنورة، من دراسة عائد منشورة https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf
+- إرشاد اجتماعي لمدة سنة: 4,800 ريال (4,800 ريال في السنة، دراسة 2025). صار له علاقات ومشاركة مع الناس. المصدر: أسعار مراكز إرشاد، من دراسة عائد منشورة https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf
+- غسيل كلى وأدويته لمريض: 91,200 ريال (91,200 ريال في السنة، دراسة 2025). وفرتوا على المريض تكلفة علاجه. المصدر: أسعار مراكز غسيل في المدينة المنورة، من دراسة عائد منشورة https://www.hayat.org.sa/rafed/uploads/website_pages/1_68749aa63b003.pdf
+- رسوم مدرسة أهلية لطالب موهوب: 47,855 ريال (47,855 ريال في السنة، 2017 و2018). دخل مدرسة ما كان يقدر عليها. الرقم قديم، قارنه بفاتورة اليوم. المصدر: فواتير مدارس، من دراسة عائد منشورة https://socialvaluereports.org/wp-content/uploads/2023/05/FINAL-KSA-Report-2017-18-Assured-Report.pdf
+- يوم تطوع: 305 ريال (2025)، ينحسب مع التكلفة. المصدر: تقرير المركز الوطني لتنمية القطاع غير الربحي، نقلته جريدة الوطن https://www.alwatan.com.sa/article/1185021
+- ما لقينا قيمة سعودية منشورة لـ: التعليم الحكومي، استقرار الأسرة، جودة الحياة، المهارات والثقة بالنفس
+
+## دراسات منشورة بالريال، العائد لكل ريال
+
+- مناهج تعليمية خارج المملكة (2025): 8.49. تقرير منشور في قاعدة Social Value UK. مداه في التقرير من 7.20 إلى 8.52. https://socialvaluereports.org/reports/the-social-value-of-the-international-curricula-organization-ico-programs-an-evaluative-sroi-report-2025/
+- غسيل كلى، المدينة المنورة (2024): 3.37. تقرير معتمد من Social Value International. والنسخة العربية من التقرير فيها 3.27. https://socialvaluereports.org/reports/social-return-on-investment-sroi-analysis-hayat-dialysis-waqf-hayat-charitable-association-in-medina-ksa/
+- أنشطة تطوع، الرياض (2026): 3.00. تقرير الجمعية، نقلته سبق. https://sabq.org/article/fNx5niP
+- منح دراسية (2017 و2018): 2.81. تقرير معتمد من Social Value International. https://socialvaluereports.org/reports/sroi-report-2017-2018-doroob-scholarship-program-in-saudi-arabia/
+- رعاية حوامل، مكة المكرمة (2022): 2.30. تقرير الجمعية. https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf
+- تنمية أسرية، مكة المكرمة (2019): 1.80. دراسة الجمعية، نقلتها جريدة المدينة. https://www.al-madina.com/article/711826/%D8%A2%D8%AE%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%88%D8%AF%D8%A9-%D8%AA%D9%86%D9%87%D9%8A-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%82%D9%8A%D8%A7%D8%B3-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-SROI
+- علاج مرضى، مكة المكرمة (2022): 1.72. تقرير الجمعية. وملخص التقرير نفسه فيه 1.36. https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf
+- عمليات فتاق، مكة المكرمة (2022): 1.44. تقرير الجمعية. وملخص التقرير نفسه فيه 1.78. https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf
+- عظام ومفاصل، مكة المكرمة (2022): 1.32. تقرير الجمعية. https://zmzm.sa/sites/default/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20Social%20Impact%20Report%202022.pdf
+
+## روابط
+
+- الأداة: https://tools.naifalduraywish.com/charity-sroi/
+- البيانات كاملة (JSON): https://tools.naifalduraywish.com/charity-sroi/sroi-data.json
+- الاستخدام: داخل الصفحة: charitySroi.calc({cost,inkind,rate,outcomes:[{what,n,v,src,years,dead,attr,disp,drop}]}). المدخلات والمعادلة في sroi-data.json.
+- كل الأدوات: https://tools.naifalduraywish.com/llms.txt
+- من إعداد نايف الدريويش (Naif Alduraywish): https://blog.naifalduraywish.com/p/naif-alduraywish.html

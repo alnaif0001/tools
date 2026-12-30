@@ -1,0 +1,4903 @@
+{
+ "name": "متى تنتهي شهادتك؟",
+ "by": "نايف الدريويش (Naif Alduraywish)",
+ "official": false,
+ "checked": "2026-12-29",
+ "language": "ar",
+ "note": "أداة مستقلة. كل رقم من صفحة الجهة المانحة. التاريخ في حساب صاحب الشهادة عند الجهة هو الفيصل.",
+ "ruleKeys": {
+  "anniv": "same day after n years",
+  "eom": "last day of the month after n years",
+  "bmS": "last day of birth month in year+3 (SHRM)",
+  "bmH": "last day of birth month on or after the 3-year month (HRCI)",
+  "dec31": "31 December of year+n, then every cycleYears",
+  "dec15": "15 December of year+3",
+  "asq": "30 June if certified January to June, otherwise 31 December, year+3",
+  "socpa": "31 December of the same year if certified January to June, otherwise the next year, then yearly",
+  "mos": "5 years; certificates earned before 2025-09-23 do not expire",
+  "none": "does not expire",
+  "link": "date depends on membership or account"
+ },
+ "certificates": [
+  {
+   "id": "shrm-cp",
+   "code": "SHRM-CP",
+   "name_ar": "محترف الموارد البشرية",
+   "issuer": "SHRM",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "bmS",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في شهر ميلادك، بعد 3 سنوات",
+   "credits": 60,
+   "creditUnit": "PDC",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: بدون حد أعلى",
+    "خدمة جهة عملك: 30 كحد أعلى",
+    "خدمة المهنة: 30 كحد أعلى"
+   ],
+   "carryOver_ar": "إذا زدت عن 60، ينتقل معك 20 نقطة كحد أعلى.",
+   "fees": [
+    {
+     "label_ar": "عضو",
+     "amount": 165,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 210,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار في آخر 12 شهر من دورتك.",
+   "grace_ar": "لك 60 يوم بعد الموعد، وتزيد الرسوم 75 دولار.",
+   "ifMissed_ar": "بعد المهلة تنسحب الشهادة، وتقدّم من جديد كأنك أول مرة.",
+   "notes_ar": [
+    "إذا شهر ميلادك قبل شهر اختبارك، ممكن تكون دورتك الأولى أقل من 3 سنوات. حسبناها على نص القاعدة، وSHRM ما نشرت مثال لهذي الحالة. تأكد من التاريخ في حسابك."
+   ],
+   "aliases": [
+    "شرم",
+    "شيرم",
+    "shrm cp",
+    "موارد بشرية"
+   ],
+   "sources": [
+    {
+     "title": "SHRM: إعادة الاعتماد",
+     "url": "https://www.shrm.org/credentials/certification/recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل SHRM لإعادة الاعتماد",
+     "url": "https://www.shrm.org/content/dam/en/shrm/credentials/shrm-certification/shrm_recertification_handbook.pdf",
+     "copyDate": "2026-11-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "shrm-scp",
+   "code": "SHRM-SCP",
+   "name_ar": "محترف أول في الموارد البشرية",
+   "issuer": "SHRM",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "bmS",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في شهر ميلادك، بعد 3 سنوات",
+   "credits": 60,
+   "creditUnit": "PDC",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: بدون حد أعلى",
+    "خدمة جهة عملك: 30 كحد أعلى",
+    "خدمة المهنة: 30 كحد أعلى"
+   ],
+   "carryOver_ar": "إذا زدت عن 60، ينتقل معك 20 نقطة كحد أعلى.",
+   "fees": [
+    {
+     "label_ar": "عضو",
+     "amount": 165,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 210,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار في آخر 12 شهر من دورتك.",
+   "grace_ar": "لك 60 يوم بعد الموعد، وتزيد الرسوم 75 دولار.",
+   "ifMissed_ar": "بعد المهلة تنسحب الشهادة، وتقدّم من جديد كأنك أول مرة.",
+   "notes_ar": [
+    "إذا شهر ميلادك قبل شهر اختبارك، ممكن تكون دورتك الأولى أقل من 3 سنوات. حسبناها على نص القاعدة، وSHRM ما نشرت مثال لهذي الحالة. تأكد من التاريخ في حسابك."
+   ],
+   "aliases": [
+    "شرم",
+    "شيرم",
+    "shrm scp",
+    "موارد بشرية"
+   ],
+   "sources": [
+    {
+     "title": "SHRM: إعادة الاعتماد",
+     "url": "https://www.shrm.org/credentials/certification/recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل SHRM لإعادة الاعتماد",
+     "url": "https://www.shrm.org/content/dam/en/shrm/credentials/shrm-certification/shrm_recertification_handbook.pdf",
+     "copyDate": "2026-11-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "aphri",
+   "code": "aPHRi",
+   "name_ar": "محترف مشارك في الموارد البشرية الدولية",
+   "issuer": "HRCI",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "bmH",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في شهر ميلادك، بعد 3 سنوات أو أكثر شوي",
+   "credits": 45,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأخلاقيات: نقطة وحدة على الأقل",
+    "التعلم الذاتي: 30 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 15 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "شهادة واحدة",
+     "amount": 169,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتوقف الشهادة 12 شهر كحد أعلى. تجددها خلالها بزيادة 100 دولار، وبعدها تنتهي نهائيا.",
+   "notes_ar": [],
+   "aliases": [
+    "hrci",
+    "موارد بشرية"
+   ],
+   "sources": [
+    {
+     "title": "دليل HRCI لإعادة الاعتماد، مراجعة يناير 2027",
+     "url": "https://www.hrci.org/docs/default-source/pdf-documents/recertification-handbook.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "phri",
+   "code": "PHRi",
+   "name_ar": "محترف الموارد البشرية الدولي",
+   "issuer": "HRCI",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "bmH",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في شهر ميلادك، بعد 3 سنوات أو أكثر شوي",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأخلاقيات: نقطة وحدة على الأقل",
+    "التعلم الذاتي: 30 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 15 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "شهادة واحدة",
+     "amount": 169,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتوقف الشهادة 12 شهر كحد أعلى. تجددها خلالها بزيادة 100 دولار، وبعدها تنتهي نهائيا.",
+   "notes_ar": [],
+   "aliases": [
+    "hrci",
+    "موارد بشرية"
+   ],
+   "sources": [
+    {
+     "title": "دليل HRCI لإعادة الاعتماد، مراجعة يناير 2027",
+     "url": "https://www.hrci.org/docs/default-source/pdf-documents/recertification-handbook.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "sphri",
+   "code": "SPHRi",
+   "name_ar": "محترف أول في الموارد البشرية الدولية",
+   "issuer": "HRCI",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "bmH",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في شهر ميلادك، بعد 3 سنوات أو أكثر شوي",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأعمال: 15 على الأقل",
+    "الأخلاقيات: نقطة وحدة على الأقل",
+    "التعلم الذاتي: 30 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 15 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "شهادة واحدة",
+     "amount": 169,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتوقف الشهادة 12 شهر كحد أعلى. تجددها خلالها بزيادة 100 دولار، وبعدها تنتهي نهائيا.",
+   "notes_ar": [],
+   "aliases": [
+    "hrci",
+    "موارد بشرية"
+   ],
+   "sources": [
+    {
+     "title": "دليل HRCI لإعادة الاعتماد، مراجعة يناير 2027",
+     "url": "https://www.hrci.org/docs/default-source/pdf-documents/recertification-handbook.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "aptd",
+   "code": "APTD",
+   "name_ar": "محترف مشارك في تطوير المواهب",
+   "issuer": "ATD",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "eom",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في الشهر، بعد 3 سنوات",
+   "credits": 40,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم المستمر: 15 على الأقل",
+    "باقي الأنواع: 15 كحد أعلى لكل نوع",
+    "العضويات المهنية: 10 كحد أعلى"
+   ],
+   "carryOver_ar": "النقاط الزايدة ما تنتقل للدورة اللي بعدها.",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 195,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار برسوم إضافية.",
+   "grace_ar": "لك 30 يوم بعد الموعد بدون غرامة.",
+   "ifMissed_ar": "بعد المهلة تنسحب الشهادة، وترجع تختبر كمتقدم جديد.",
+   "notes_ar": [
+    "دليل التجديد يقول آخر الشهر، ومثال في دليل الشهادة ينتهي قبلها بأيام. التاريخ في حسابك هو الفيصل."
+   ],
+   "aliases": [
+    "atd",
+    "تدريب",
+    "تطوير المواهب"
+   ],
+   "sources": [
+    {
+     "title": "دليل ATD لإعادة الاعتماد، مايو 2024",
+     "url": "https://assets.td.org/m/4f458395c053022c/original/ATD_May2024_Recertification_Guide.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل شهادة APTD، يناير 2026",
+     "url": "https://assets.td.org/m/1db17e40338e8d55/original/APTD-Certification-Handbook-January-2026.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cptd",
+   "code": "CPTD",
+   "name_ar": "محترف معتمد في تطوير المواهب",
+   "issuer": "ATD",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "eom",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في الشهر، بعد 3 سنوات",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم المستمر: 20 على الأقل",
+    "باقي الأنواع: 20 كحد أعلى لكل نوع",
+    "العضويات المهنية: 15 كحد أعلى"
+   ],
+   "carryOver_ar": "النقاط الزايدة ما تنتقل للدورة اللي بعدها.",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 250,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، أو تعيد الاختبار برسوم إضافية.",
+   "grace_ar": "لك 30 يوم بعد الموعد بدون غرامة.",
+   "ifMissed_ar": "بعد المهلة تنسحب الشهادة، وترجع تختبر كمتقدم جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "atd",
+    "cplp",
+    "تدريب",
+    "تطوير المواهب"
+   ],
+   "sources": [
+    {
+     "title": "دليل ATD لإعادة الاعتماد، مايو 2024",
+     "url": "https://assets.td.org/m/4f458395c053022c/original/ATD_May2024_Recertification_Guide.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل شهادة CPTD، يناير 2026",
+     "url": "https://assets.td.org/m/3ff6672d118576a7/original/CPTD-Certification-Handbook-January-2026.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cipd",
+   "code": "CIPD",
+   "name_ar": "المستوى الثالث والخامس والسابع",
+   "issuer": "CIPD",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "3 سجلات تطوير مهني على الأقل كل سنة",
+    "ينصحون بحوالي 30 ساعة في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "تتغير حسب درجة العضوية ومدتها.",
+   "howToRenew_ar": "اللي يتجدد هو عضويتك واللقب بعد اسمك، مثل Assoc CIPD. العضوية من 1 يوليو إلى 30 يونيو.",
+   "grace_ar": "",
+   "ifMissed_ar": "إذا ما دفعت خلال 28 يوم من 1 يوليو، يروح حقك في استخدام اللقب.",
+   "notes_ar": [
+    "ما لقينا في صفحات CIPD اللي قريناها تاريخ انتهاء للمؤهل نفسه."
+   ],
+   "aliases": [
+    "سي اي بي دي",
+    "موارد بشرية",
+    "assoc cipd"
+   ],
+   "sources": [
+    {
+     "title": "CIPD: شروط العضوية",
+     "url": "https://www.cipd.org/en/terms-conditions/membership/",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CIPD: سياسة التطوير المهني",
+     "url": "https://www.cipd.org/en/learning/cpd/policy/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cmp",
+   "code": "CMP",
+   "name_ar": "محترف إدارة الاتصال",
+   "issuer": "GCCC",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": 40,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 40,
+   "variants": [],
+   "creditRules_ar": [
+    "ما يزيد أي نوع عن 24 نقطة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو، حسب دولتك",
+     "amount": "50 أو 95",
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو، حسب دولتك",
+     "amount": "95 أو 150",
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "تجديد سنوي.",
+   "grace_ar": "",
+   "ifMissed_ar": "لك 90 يوم بعد الانتهاء ترجّعها. بعدها تختبر من جديد، إلا إذا وافقوا على تمديد.",
+   "notes_ar": [
+    "الدليل يقول «الموعد المنشور» وما يكتبه. موعدك في حسابك عندهم."
+   ],
+   "aliases": [
+    "iabc",
+    "اتصال مؤسسي",
+    "تواصل",
+    "communication management professional"
+   ],
+   "sources": [
+    {
+     "title": "GCCC: دليل المرشح، أغسطس 2022",
+     "url": "https://gcccouncil.org/Portals/0/GCCC%20Candidate%20Handbook%20Rev_0822_Final.pdf",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "scmp",
+   "code": "SCMP",
+   "name_ar": "محترف استراتيجي في إدارة الاتصال",
+   "issuer": "GCCC",
+   "field": "الموارد البشرية والاتصال",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": 40,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 40,
+   "variants": [],
+   "creditRules_ar": [
+    "ما يزيد أي نوع عن 24 نقطة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو، حسب دولتك",
+     "amount": "50 أو 95",
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو، حسب دولتك",
+     "amount": "95 أو 150",
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "تجديد سنوي.",
+   "grace_ar": "",
+   "ifMissed_ar": "لك 90 يوم بعد الانتهاء ترجّعها. بعدها تختبر من جديد، إلا إذا وافقوا على تمديد.",
+   "notes_ar": [
+    "الدليل يقول «الموعد المنشور» وما يكتبه. موعدك في حسابك عندهم."
+   ],
+   "aliases": [
+    "iabc",
+    "اتصال مؤسسي",
+    "تواصل",
+    "strategic communication management professional"
+   ],
+   "sources": [
+    {
+     "title": "GCCC: دليل المرشح، أغسطس 2022",
+     "url": "https://gcccouncil.org/Portals/0/GCCC%20Candidate%20Handbook%20Rev_0822_Final.pdf",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmp",
+   "code": "PMP",
+   "name_ar": "إدارة المشاريع الاحترافية",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 35 على الأقل، منها 8 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 25 كحد أعلى، منها 8 لممارسة شغلك"
+   ],
+   "carryOver_ar": "ينتقل معك 20 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "بي ام بي",
+    "ادارة مشاريع",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "capm",
+   "code": "CAPM",
+   "name_ar": "مشارك معتمد في إدارة المشاريع",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 15,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 9 على الأقل، منها نقطتين في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 6 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 5 نقاط كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "ادارة مشاريع",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmi-acp",
+   "code": "PMI-ACP",
+   "name_ar": "ممارس أجايل",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 18 على الأقل، منها 4 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 12 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 10 نقاط كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "agile",
+    "اجايل",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmi-rmp",
+   "code": "PMI-RMP",
+   "name_ar": "إدارة مخاطر المشاريع",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 18 على الأقل، منها 4 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 12 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 10 نقاط كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "مخاطر",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmi-pba",
+   "code": "PMI-PBA",
+   "name_ar": "تحليل الأعمال",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 35 على الأقل، منها 8 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 25 كحد أعلى، منها 8 لممارسة شغلك"
+   ],
+   "carryOver_ar": "ينتقل معك 20 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "محلل اعمال",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pgmp",
+   "code": "PgMP",
+   "name_ar": "إدارة البرامج",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 35 على الأقل، منها 8 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 25 كحد أعلى، منها 8 لممارسة شغلك"
+   ],
+   "carryOver_ar": "ينتقل معك 20 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "برامج",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pfmp",
+   "code": "PfMP",
+   "name_ar": "إدارة المحافظ",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 35 على الأقل، منها 8 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 25 كحد أعلى، منها 8 لممارسة شغلك"
+   ],
+   "carryOver_ar": "ينتقل معك 20 نقطة كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "محافظ",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmi-sp",
+   "code": "PMI-SP",
+   "name_ar": "جدولة المشاريع",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 18 على الأقل، منها 4 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 12 كحد أعلى"
+   ],
+   "carryOver_ar": "ينتقل معك 10 نقاط كحد أعلى، من اللي جمعتها في آخر 12 شهر.",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "جدولة",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pmi-cp",
+   "code": "PMI-CP",
+   "name_ar": "مشاريع التشييد",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 18 على الأقل، منها 4 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 12 كحد أعلى"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [
+    "الدليل أقدم من هذي الشهادة. النقاط من صفحة PMI الحالية، والرسوم ومدة التعليق من القاعدة العامة في الدليل."
+   ],
+   "aliases": [
+    "تشييد",
+    "مقاولات",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cpmai",
+   "code": "PMI-CPMAI",
+   "name_ar": "إدارة مشاريع الذكاء الاصطناعي",
+   "issuer": "PMI",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "التعليم: 18 على الأقل، منها 4 في كل نوع: طرق العمل، ومهارات التأثير، وفهم الأعمال",
+    "خدمة المهنة: 12 كحد أعلى"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو PMI",
+     "amount": 60,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "من دليل PMI المنشور، ونسخته من أبريل 2022. تأكد من المبلغ في حسابك قبل الدفع.",
+   "howToRenew_ar": "نقاط تسجلها في حسابك عند PMI.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة 12 شهر وما تستخدم اللقب. إذا ما كملت خلالها تنتهي، وتقدّم وتختبر من جديد.",
+   "notes_ar": [
+    "الدليل أقدم من هذي الشهادة. النقاط من صفحة PMI الحالية، والرسوم ومدة التعليق من القاعدة العامة في الدليل."
+   ],
+   "aliases": [
+    "ذكاء اصطناعي",
+    "pmi"
+   ],
+   "sources": [
+    {
+     "title": "PMI: النقاط المطلوبة لكل شهادة",
+     "url": "https://www.pmi.org/certifications/certification-resources/maintain/pdu",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "دليل PMI لمتطلبات الاستمرار (CCR)، نسخة أبريل 2022",
+     "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/resources/ccr-certification-requirements-handbook.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccmp",
+   "code": "CCMP",
+   "name_ar": "محترف إدارة التغيير",
+   "issuer": "ACMP",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "PDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو",
+     "amount": 100,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط تقدّمها في السنة الثالثة.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة سنة، وبعدها تنتهي وتبدأ التقديم من الصفر.",
+   "notes_ar": [],
+   "aliases": [
+    "acmp",
+    "تغيير",
+    "ادارة التغيير"
+   ],
+   "sources": [
+    {
+     "title": "ACMP: تجديد CCMP",
+     "url": "https://www.acmpglobal.org/page/renew-your-ccmp",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ACMP: أسئلة CCMP",
+     "url": "https://www.acmpglobal.org/page/faqs_ccmp",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "prosci",
+   "code": "Prosci",
+   "name_ar": "ممارس تغيير معتمد",
+   "issuer": "Prosci",
+   "field": "المشاريع والتغيير",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ما تنتهي، وما فيها تجديد إلزامي.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "بروساي",
+    "تغيير",
+    "ادارة التغيير",
+    "adkar"
+   ],
+   "sources": [
+    {
+     "title": "Prosci: الأسئلة الشائعة",
+     "url": "https://www.prosci.com/change-management-training-faqs",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "csm",
+   "code": "CSM",
+   "name_ar": "سكرم ماستر",
+   "issuer": "Scrum Alliance",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": 20,
+   "creditUnit": "SEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 100,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات ورسوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما تنسحب. تقدر تجددها بعد الموعد، وتبدأ سنتين جديدة من يوم الدفع.",
+   "notes_ar": [],
+   "aliases": [
+    "scrum",
+    "سكرم",
+    "اجايل"
+   ],
+   "sources": [
+    {
+     "title": "Scrum Alliance: تجديد الشهادات",
+     "url": "https://www.scrumalliance.org/get-certified/renewing-certifications",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Scrum Alliance: التجديد بعد الانتهاء",
+     "url": "https://support.scrumalliance.org/hc/en-us/articles/360015778231-What-is-the-grace-period-for-renewing-a-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cspo",
+   "code": "CSPO",
+   "name_ar": "مالك منتج",
+   "issuer": "Scrum Alliance",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": 20,
+   "creditUnit": "SEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 100,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات ورسوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما تنسحب. تقدر تجددها بعد الموعد، وتبدأ سنتين جديدة من يوم الدفع.",
+   "notes_ar": [],
+   "aliases": [
+    "scrum",
+    "سكرم",
+    "اجايل"
+   ],
+   "sources": [
+    {
+     "title": "Scrum Alliance: تجديد الشهادات",
+     "url": "https://www.scrumalliance.org/get-certified/renewing-certifications",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Scrum Alliance: التجديد بعد الانتهاء",
+     "url": "https://support.scrumalliance.org/hc/en-us/articles/360015778231-What-is-the-grace-period-for-renewing-a-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "a-csm",
+   "code": "A-CSM",
+   "name_ar": "سكرم ماستر متقدم",
+   "issuer": "Scrum Alliance",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": 30,
+   "creditUnit": "SEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 175,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات ورسوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما تنسحب. تقدر تجددها بعد الموعد، وتبدأ سنتين جديدة من يوم الدفع.",
+   "notes_ar": [],
+   "aliases": [
+    "scrum",
+    "سكرم",
+    "اجايل"
+   ],
+   "sources": [
+    {
+     "title": "Scrum Alliance: تجديد الشهادات",
+     "url": "https://www.scrumalliance.org/get-certified/renewing-certifications",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Scrum Alliance: التجديد بعد الانتهاء",
+     "url": "https://support.scrumalliance.org/hc/en-us/articles/360015778231-What-is-the-grace-period-for-renewing-a-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "csp-sm",
+   "code": "CSP-SM",
+   "name_ar": "محترف سكرم ماستر",
+   "issuer": "Scrum Alliance",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": 40,
+   "creditUnit": "SEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 250,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات ورسوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما تنسحب. تقدر تجددها بعد الموعد، وتبدأ سنتين جديدة من يوم الدفع.",
+   "notes_ar": [],
+   "aliases": [
+    "scrum",
+    "سكرم",
+    "اجايل"
+   ],
+   "sources": [
+    {
+     "title": "Scrum Alliance: تجديد الشهادات",
+     "url": "https://www.scrumalliance.org/get-certified/renewing-certifications",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Scrum Alliance: التجديد بعد الانتهاء",
+     "url": "https://support.scrumalliance.org/hc/en-us/articles/360015778231-What-is-the-grace-period-for-renewing-a-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "psm",
+   "code": "PSM I",
+   "name_ar": "محترف سكرم ماستر من Scrum.org",
+   "issuer": "Scrum.org",
+   "field": "المشاريع والتغيير",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "شهادة مدى الحياة، بدون رسوم سنوية.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "scrum",
+    "سكرم",
+    "psm 1"
+   ],
+   "sources": [
+    {
+     "title": "Scrum.org: شهادة PSM I",
+     "url": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "itil4",
+   "code": "ITIL 4 / ITIL 5",
+   "name_ar": "إدارة خدمات التقنية",
+   "issuer": "PeopleCert",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما قدرنا نقرأ سعر الاشتراك من صفحاتهم.",
+   "howToRenew_ar": "تختبر مرة ثانية، أو تاخذ شهادة ثانية من نفس العائلة، أو تجمع 20 نقطة كل سنة لمدة 3 سنوات مع اشتراك PeopleCert Plus.",
+   "grace_ar": "",
+   "ifMissed_ar": "يبقى اسمك في سجل التحقق، ومعه ملاحظة إن شهادتك ما هي على المتطلبات الحالية.",
+   "notes_ar": [
+    "كل شهاداتك في ITIL لها موعد واحد: 3 سنوات من آخر اختبار نجحت فيه."
+   ],
+   "aliases": [
+    "ايتل",
+    "itil",
+    "itil v4",
+    "itil version 5"
+   ],
+   "sources": [
+    {
+     "title": "PeopleCert: أسئلة ITIL",
+     "url": "https://www.peoplecert.org/help-and-support/faq-itil",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "PeopleCert: الأسئلة الشائعة",
+     "url": "https://www.peoplecert.org/help-and-support/FAQ",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "PeopleCert: برنامج نقاط التطوير",
+     "url": "https://www.peoplecert.org/-/media/peoplecert/landing-pages/downloadable/continuous-professional-development-cpd-peoplecerts-pathways-to-recertification.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "itil3",
+   "code": "ITIL v3",
+   "name_ar": "النسخة القديمة",
+   "issuer": "PeopleCert",
+   "field": "التقنية والبيانات",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "مواعيد التجديد ما تنطبق على شهادات ITIL v3.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "ايتل",
+    "itil"
+   ],
+   "sources": [
+    {
+     "title": "PeopleCert: الأسئلة الشائعة",
+     "url": "https://www.peoplecert.org/help-and-support/FAQ",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "prince2",
+   "code": "PRINCE2",
+   "name_ar": "إدارة المشاريع بمنهج برنس تو",
+   "issuer": "PeopleCert",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما قدرنا نقرأ سعر الاشتراك من صفحاتهم.",
+   "howToRenew_ar": "تختبر مرة ثانية، أو تاخذ شهادة ثانية من نفس العائلة، أو تجمع 20 نقطة كل سنة لمدة 3 سنوات مع اشتراك PeopleCert Plus.",
+   "grace_ar": "",
+   "ifMissed_ar": "يبقى اسمك في سجل التحقق، ومعه ملاحظة إن شهادتك ما هي على المتطلبات الحالية.",
+   "notes_ar": [],
+   "aliases": [
+    "برنس",
+    "prince 2",
+    "ادارة مشاريع"
+   ],
+   "sources": [
+    {
+     "title": "PeopleCert: أسئلة ITIL",
+     "url": "https://www.peoplecert.org/help-and-support/faq-itil",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "PeopleCert: الأسئلة الشائعة",
+     "url": "https://www.peoplecert.org/help-and-support/FAQ",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "PeopleCert: برنامج نقاط التطوير",
+     "url": "https://www.peoplecert.org/-/media/peoplecert/landing-pages/downloadable/continuous-professional-development-cpd-peoplecerts-pathways-to-recertification.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cma",
+   "code": "CMA",
+   "name_ar": "المحاسب الإداري المعتمد",
+   "issuer": "IMA",
+   "field": "المحاسبة والمال",
+   "rule": "dec31",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر كل سنة، من السنة اللي بعدها",
+   "credits": 30,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأخلاقيات: ساعتين على الأقل"
+   ],
+   "carryOver_ar": "نشرة IMA في 2017 ذكرت إن 10 ساعات كحد أعلى تنتقل للسنة اللي بعدها.",
+   "fees": [],
+   "feeNote_ar": "يلزمك اشتراك IMA نشط. ما قدرنا نقرأ سعره من صفحاتهم.",
+   "howToRenew_ar": "30 ساعة كل سنة، مع اشتراك IMA نشط.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما قدرنا نقرأ خطوات الرجوع من صفحاتهم. اسأل IMA عن طريقة الرجوع.",
+   "notes_ar": [
+    "حسبنا أول سنة من يناير اللي بعد حصولك على الشهادة. IMA تقول «كل سنة بعد الشهادة»، وما قدرنا نفتح مستند القواعد الكامل. تأكد من ملفك."
+   ],
+   "aliases": [
+    "سي ام اي",
+    "محاسب اداري",
+    "ima"
+   ],
+   "sources": [
+    {
+     "title": "IMA: متطلبات التعليم المستمر",
+     "url": "https://help.imanet.org/s/article/What-is-the-Continuing-Professional-Education-CPE-requirement",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "IMA: كيف تحافظ على CMA",
+     "url": "https://www.imaglobal.org/certifications/cma/how-to",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "نشرة IMA عن موعد نهاية السنة، أكتوبر 2017",
+     "url": "https://www.imanet.org/newsletters/inside-ima/2017/october/times-running-out-to-fulfill-your-cpe-requirement",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cia",
+   "code": "CIA",
+   "name_ar": "المدقق الداخلي المعتمد",
+   "issuer": "IIA",
+   "field": "المحاسبة والمال",
+   "rule": "dec31",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر كل سنة، من السنة اللي بعدها",
+   "credits": 40,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأخلاقيات: ساعتين كل سنة",
+    "غير الممارس: 20 ساعة بدل 40"
+   ],
+   "carryOver_ar": "الساعات الزايدة من السنة اللي قبلها تغطي النقص.",
+   "fees": [
+    {
+     "label_ar": "عضو",
+     "amount": 30,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 120,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تسجلها من 1 أكتوبر إلى 31 ديسمبر كل سنة.",
+   "grace_ar": "",
+   "ifMissed_ar": "تصير «مهلة، غير نشطة» وما تستخدم اللقب. إذا مرت 24 شهر تنسحب.",
+   "notes_ar": [
+    "الرسوم تختلف إذا تجدد عن طريق المعهد في بلدك."
+   ],
+   "aliases": [
+    "سي اي اي",
+    "تدقيق داخلي",
+    "مراجعة داخلية",
+    "iia"
+   ],
+   "sources": [
+    {
+     "title": "IIA: سياسة التجديد السنوي",
+     "url": "https://www.theiia.org/globalassets/site/certifications/cpe-policy/annual-certification-renewal-policy.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "IIA: متطلبات التعليم المستمر",
+     "url": "https://www.theiia.org/en/certifications/already-certified/cpe-requirements/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "IIA: الرسوم",
+     "url": "https://www.theiia.org/en/certifications/new-to-certification/Pricing/",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "crma",
+   "code": "CRMA",
+   "name_ar": "توكيد إدارة المخاطر",
+   "issuer": "IIA",
+   "field": "المخاطر والالتزام",
+   "rule": "dec31",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر كل سنة، من السنة اللي بعدها",
+   "credits": 20,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الأخلاقيات: ساعتين كل سنة",
+    "غير الممارس: 10 ساعات بدل 20"
+   ],
+   "carryOver_ar": "الساعات الزايدة من السنة اللي قبلها تغطي النقص.",
+   "fees": [
+    {
+     "label_ar": "عضو",
+     "amount": 20,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 120,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تسجلها من 1 أكتوبر إلى 31 ديسمبر كل سنة.",
+   "grace_ar": "",
+   "ifMissed_ar": "تصير «مهلة، غير نشطة» وما تستخدم اللقب. إذا مرت 24 شهر تنسحب.",
+   "notes_ar": [
+    "الرسوم تختلف إذا تجدد عن طريق المعهد في بلدك."
+   ],
+   "aliases": [
+    "مخاطر",
+    "iia"
+   ],
+   "sources": [
+    {
+     "title": "IIA: سياسة التجديد السنوي",
+     "url": "https://www.theiia.org/globalassets/site/certifications/cpe-policy/annual-certification-renewal-policy.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "IIA: متطلبات التعليم المستمر",
+     "url": "https://www.theiia.org/en/certifications/already-certified/cpe-requirements/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "IIA: الرسوم",
+     "url": "https://www.theiia.org/en/certifications/new-to-certification/Pricing/",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cfa",
+   "code": "CFA",
+   "name_ar": "محلل مالي معتمد",
+   "issuer": "CFA Institute",
+   "field": "المحاسبة والمال",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "20 نقطة تعلم في السنة، منها 2 في الأخلاقيات: ينصحون فيها وما هي إلزامية"
+   ],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما قدرنا نقرأ مبلغ الاشتراك وموعده من صفحة مفتوحة.",
+   "howToRenew_ar": "كل سنة توقّع إقرار السلوك المهني وتدفع اشتراك العضوية.",
+   "grace_ar": "",
+   "ifMissed_ar": "إذا ما قدمت الإقرار، يتوقف حقك في استخدام لقب CFA.",
+   "notes_ar": [],
+   "aliases": [
+    "سي اف اي",
+    "محلل مالي"
+   ],
+   "sources": [
+    {
+     "title": "CFA Institute: إقرار السلوك المهني",
+     "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/support/conduct/professional-conduct-statement-faq.pdf",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CFA Institute: برنامج التعلم المهني",
+     "url": "https://www.cfainstitute.org/en/membership/professional-development/ce/credits",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "frm",
+   "code": "FRM",
+   "name_ar": "مدير مخاطر مالية",
+   "issuer": "GARP",
+   "field": "المحاسبة والمال",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "40 نقطة كل سنتين",
+    "الدورة من 1 يناير إلى 31 ديسمبر من السنة اللي بعدها"
+   ],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ما لقينا تاريخ انتهاء في صفحات GARP. عندهم برنامج تطوير يشجعونك عليه.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "garp",
+    "مخاطر مالية"
+   ],
+   "sources": [
+    {
+     "title": "GARP: أسئلة FRM",
+     "url": "https://www.garp.org/frm/frequently-asked-questions",
+     "copyDate": "2026-11-06",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cfe",
+   "code": "CFE",
+   "name_ar": "فاحص احتيال معتمد",
+   "issuer": "ACFE",
+   "field": "المخاطر والالتزام",
+   "rule": "eom",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "آخر يوم في الشهر، بعد سنة",
+   "credits": 20,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "الاحتيال: 10 على الأقل",
+    "الأخلاقيات: 2 على الأقل"
+   ],
+   "carryOver_ar": "ينتقل معك 10 نقاط كحد أعلى، إذا كملت شرط الاحتيال والأخلاقيات.",
+   "fees": [],
+   "feeNote_ar": "ما قريناها في صفحات ACFE.",
+   "howToRenew_ar": "نقاط كل سنة، وتقر فيها قبل آخر شهر ذكرى حصولك على الشهادة.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة وما تعرّف نفسك فيها.",
+   "notes_ar": [
+    "الجدد لهم فترة إعفاء في البداية. مدتها ما هي مكتوبة في الصفحات اللي قريناها."
+   ],
+   "aliases": [
+    "acfe",
+    "احتيال"
+   ],
+   "sources": [
+    {
+     "title": "ACFE: أسئلة الالتزام بالتعليم المستمر",
+     "url": "https://www.acfe.com/cfe-credential/continuing-professional-education-cpe-requirements/faq-cpe-compliance",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ACFE: متطلبات التعليم المستمر",
+     "url": "https://www.acfe.com/cfe-credential/continuing-professional-education-cpe-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "socpa",
+   "code": "زمالة SOCPA",
+   "name_ar": "الهيئة السعودية للمراجعين والمحاسبين",
+   "issuer": "SOCPA",
+   "field": "المحاسبة والمال",
+   "rule": "socpa",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر كل سنة",
+   "credits": 65,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [
+    {
+     "label_ar": "مرخّص لمزاولة المهنة",
+     "credits": 65
+    },
+    {
+     "label_ar": "غير مرخّص",
+     "credits": 50
+    }
+   ],
+   "creditRules_ar": [
+    "وعلى 3 سنوات: 300 نقطة للمرخّص، و180 لغيره",
+    "ساعة التعليم الرسمي بـ 3 نقاط، وغير الرسمي بنقطة"
+   ],
+   "carryOver_ar": "الزايد ما ينتقل لسنة ثانية.",
+   "fees": [],
+   "feeNote_ar": "رسوم العضوية ما هي مكتوبة في الصفحات اللي قريناها.",
+   "howToRenew_ar": "نقاط كل سنة ميلادية. البيانات تتقدم خلال شهر من نهاية السنة.",
+   "grace_ar": "",
+   "ifMissed_ar": "عدم الالتزام ممكن يوصل لإلغاء العضوية بقرار من مجلس الإدارة.",
+   "notes_ar": [
+    "قواعد 2021 تحسبها بالساعات، وصفحة الأسئلة تحسبها بالنقاط. أخذنا النقاط من صفحة الأسئلة. تأكد من حسابك في الهيئة."
+   ],
+   "aliases": [
+    "سوكبا",
+    "محاسب قانوني",
+    "زمالة"
+   ],
+   "sources": [
+    {
+     "title": "الهيئة السعودية للمراجعين والمحاسبين: أسئلة التعليم المهني المستمر",
+     "url": "https://socpa.org.sa/Socpa/Membership/Continuing-Education/FAQ.aspx",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "قواعد برنامج التعليم المهني المستمر، سبتمبر 2021",
+     "url": "https://socpa.org.sa/SOCPA/files/de/de4aff64-112a-4e65-92c5-6bc084727d48.pdf",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cams",
+   "code": "CAMS",
+   "name_ar": "أخصائي مكافحة غسل الأموال",
+   "issuer": "ACAMS",
+   "field": "المخاطر والالتزام",
+   "rule": "dec15",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "15 ديسمبر من السنة الثالثة",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [
+    "من ACAMS نفسها: 12 على الأقل"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "قبل 1 أكتوبر",
+     "amount": 200,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "قبل 15 ديسمبر",
+     "amount": 250,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "قبل 31 مارس بعدها",
+     "amount": 300,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط، مع عضوية ACAMS نشطة.",
+   "grace_ar": "تقدر تقدّم إلى 31 مارس بالرسوم الأعلى، بس النقاط لازم تكون مجموعة قبل 15 ديسمبر.",
+   "ifMissed_ar": "بعد 31 مارس تنسحب الشهادة، وتشتري الباقة وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "كامز",
+    "غسل الاموال",
+    "غسيل اموال",
+    "acams"
+   ],
+   "sources": [
+    {
+     "title": "دليل مرشح CAMS",
+     "url": "https://www.acams.org/en/media/document/6341",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ACAMS: إعادة الاعتماد (عربي)",
+     "url": "https://www.acams.org/ar/certifications/recertification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "grcp",
+   "code": "GRCP",
+   "name_ar": "محترف الحوكمة والمخاطر والالتزام",
+   "issuer": "OCEG",
+   "field": "المخاطر والالتزام",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": 8,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": 8,
+   "variants": [],
+   "creditRules_ar": [
+    "8 ساعات في السنة تكفي كل شهادات OCEG",
+    "الفترة الأولى إلى أول تجديد: بدون ساعات"
+   ],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "شرطها اشتراك Pro All Access نشط. الصفحة ذكرت إن النسخة اللي ما تتجدد بـ 875 دولار.",
+   "howToRenew_ar": "تتجدد مع اشتراك OCEG. موعدها هو موعد تجديد اشتراكك.",
+   "grace_ar": "",
+   "ifMissed_ar": "لك 90 يوم تصلحها، وبعدها تنحذف من سجلهم.",
+   "notes_ar": [],
+   "aliases": [
+    "grca",
+    "حوكمة",
+    "oceg"
+   ],
+   "sources": [
+    {
+     "title": "OCEG: المحافظة على الشهادة",
+     "url": "https://www.oceg.org/certifications/maintain/",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "agrc",
+   "code": "GRCO",
+   "name_ar": "مسؤول الحوكمة والمخاطر والالتزام",
+   "issuer": "AGRC",
+   "field": "المخاطر والالتزام",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": 10,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": 10,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "العضوية المهنية",
+     "amount": 135,
+     "currency": "GBP",
+     "per_ar": "سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "مع النجاح تجيك عضوية مهنية سنة بدون مقابل. بعدها تجددها عشان تبقى «عضو مهني».",
+   "grace_ar": "",
+   "ifMissed_ar": "ما هو مكتوب في الصفحات اللي قريناها.",
+   "notes_ar": [
+    "ما لقينا في صفحاتهم تاريخ انتهاء للشهادة نفسها. وICO وCRMO وICCGO من نفس الجهة."
+   ],
+   "aliases": [
+    "agrc",
+    "ico",
+    "crmo",
+    "iccgo",
+    "fcps",
+    "التزام",
+    "مخاطر",
+    "حوكمة"
+   ],
+   "sources": [
+    {
+     "title": "AGRC: العضوية",
+     "url": "https://agrc.org/membership-2/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "AGRC: شهادة GRCO",
+     "url": "https://agrc.org/grco/",
+     "copyDate": "2026-12-27",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cisa",
+   "code": "CISA",
+   "name_ar": "مدقق نظم المعلومات",
+   "issuer": "ISACA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "dec31",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر، بعد 3 سنوات",
+   "credits": 120,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": 20,
+   "variants": [],
+   "creditRules_ar": [
+    "20 ساعة على الأقل كل سنة",
+    "التوجيه المهني: 10 ساعات كحد أعلى في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ISACA",
+     "amount": 45,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 85,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تسجلها قبل 31 ديسمبر كل سنة. الرسوم مستحقة في 1 يناير.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنسحب الشهادة. ترجيعها برسوم 50 دولار فوق المتأخرات.",
+   "notes_ar": [
+    "فترة الثلاث سنوات تبدأ من 1 يناير اللي بعد حصولك على الشهادة. وتاريخك مكتوب في فاتورة ISACA السنوية."
+   ],
+   "aliases": [
+    "isaca",
+    "ايساكا",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISACA: المحافظة على CISA",
+     "url": "https://www.isaca.org/credentialing/cisa/maintain-cisa-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "سياسة ISACA للتعليم المستمر، يناير 2025",
+     "url": "https://www.isaca.org/credentialing/-/media/204a258e93f54cf4814460f6bf5ef85e.ashx",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cism",
+   "code": "CISM",
+   "name_ar": "مدير أمن المعلومات",
+   "issuer": "ISACA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "dec31",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر، بعد 3 سنوات",
+   "credits": 120,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": 20,
+   "variants": [],
+   "creditRules_ar": [
+    "20 ساعة على الأقل كل سنة",
+    "التوجيه المهني: 10 ساعات كحد أعلى في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ISACA",
+     "amount": 45,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 85,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تسجلها قبل 31 ديسمبر كل سنة. الرسوم مستحقة في 1 يناير.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنسحب الشهادة. راجع ISACA عن الرجوع.",
+   "notes_ar": [
+    "فترة الثلاث سنوات تبدأ من 1 يناير اللي بعد حصولك على الشهادة. وتاريخك مكتوب في فاتورة ISACA السنوية."
+   ],
+   "aliases": [
+    "isaca",
+    "ايساكا",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISACA: المحافظة على CISM",
+     "url": "https://www.isaca.org/credentialing/cism/maintain-cism-certification",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "سياسة ISACA للتعليم المستمر، يناير 2025",
+     "url": "https://www.isaca.org/credentialing/-/media/204a258e93f54cf4814460f6bf5ef85e.ashx",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "crisc",
+   "code": "CRISC",
+   "name_ar": "مخاطر نظم المعلومات",
+   "issuer": "ISACA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "dec31",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر، بعد 3 سنوات",
+   "credits": 120,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": 20,
+   "variants": [],
+   "creditRules_ar": [
+    "20 ساعة على الأقل كل سنة",
+    "التوجيه المهني: 10 ساعات كحد أعلى في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ISACA",
+     "amount": 45,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 85,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تسجلها قبل 31 ديسمبر كل سنة. الرسوم مستحقة في 1 يناير.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنسحب الشهادة. راجع ISACA عن الرجوع.",
+   "notes_ar": [
+    "فترة الثلاث سنوات تبدأ من 1 يناير اللي بعد حصولك على الشهادة. وتاريخك مكتوب في فاتورة ISACA السنوية."
+   ],
+   "aliases": [
+    "isaca",
+    "ايساكا",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISACA: المحافظة على CRISC",
+     "url": "https://www.isaca.org/en/credentialing/crisc/maintain-crisc-certification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "سياسة ISACA للتعليم المستمر، يناير 2025",
+     "url": "https://www.isaca.org/credentialing/-/media/204a258e93f54cf4814460f6bf5ef85e.ashx",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cissp",
+   "code": "CISSP",
+   "name_ar": "محترف أمن نظم المعلومات",
+   "issuer": "ISC2",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 120,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 40,
+   "variants": [],
+   "creditRules_ar": [
+    "المجموعة أ: 90 على الأقل",
+    "يقترحون 40 في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 135,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "لك 90 يوم بعد الموعد تسجل نقاطك.",
+   "ifMissed_ar": "بعدها تتعلق العضوية سنتين كحد أعلى، ثم تنتهي.",
+   "notes_ar": [
+    "إذا عندك أكثر من شهادة من ISC2، موعدها كلها على أول شهادة أخذتها."
+   ],
+   "aliases": [
+    "isc2",
+    "امن سيبراني",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISC2: سياسات الأعضاء",
+     "url": "https://www.isc2.org/policies-procedures/member-policies",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ISC2: الرسوم السنوية",
+     "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccsp",
+   "code": "CCSP",
+   "name_ar": "محترف أمن السحابة",
+   "issuer": "ISC2",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 90,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 30,
+   "variants": [],
+   "creditRules_ar": [
+    "المجموعة أ: 60 على الأقل",
+    "يقترحون 30 في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 135,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "لك 90 يوم بعد الموعد تسجل نقاطك.",
+   "ifMissed_ar": "بعدها تتعلق العضوية سنتين كحد أعلى، ثم تنتهي.",
+   "notes_ar": [
+    "إذا عندك أكثر من شهادة من ISC2، موعدها كلها على أول شهادة أخذتها."
+   ],
+   "aliases": [
+    "isc2",
+    "امن سيبراني",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISC2: سياسات الأعضاء",
+     "url": "https://www.isc2.org/policies-procedures/member-policies",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ISC2: الرسوم السنوية",
+     "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "sscp",
+   "code": "SSCP",
+   "name_ar": "ممارس أمن الأنظمة",
+   "issuer": "ISC2",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 20,
+   "variants": [],
+   "creditRules_ar": [
+    "المجموعة أ: 45 على الأقل",
+    "يقترحون 20 في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 135,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "لك 90 يوم بعد الموعد تسجل نقاطك.",
+   "ifMissed_ar": "بعدها تتعلق العضوية سنتين كحد أعلى، ثم تنتهي.",
+   "notes_ar": [
+    "إذا عندك أكثر من شهادة من ISC2، موعدها كلها على أول شهادة أخذتها."
+   ],
+   "aliases": [
+    "isc2",
+    "امن سيبراني",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISC2: سياسات الأعضاء",
+     "url": "https://www.isc2.org/policies-procedures/member-policies",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ISC2: الرسوم السنوية",
+     "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cgrc",
+   "code": "CGRC",
+   "name_ar": "الحوكمة والمخاطر والالتزام في التقنية",
+   "issuer": "ISC2",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 20,
+   "variants": [],
+   "creditRules_ar": [
+    "المجموعة أ: 45 على الأقل",
+    "يقترحون 20 في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 135,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "لك 90 يوم بعد الموعد تسجل نقاطك.",
+   "ifMissed_ar": "بعدها تتعلق العضوية سنتين كحد أعلى، ثم تنتهي.",
+   "notes_ar": [
+    "إذا عندك أكثر من شهادة من ISC2، موعدها كلها على أول شهادة أخذتها."
+   ],
+   "aliases": [
+    "isc2",
+    "امن سيبراني",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISC2: سياسات الأعضاء",
+     "url": "https://www.isc2.org/policies-procedures/member-policies",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ISC2: الرسوم السنوية",
+     "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "isc2-cc",
+   "code": "CC",
+   "name_ar": "أساسيات الأمن السيبراني",
+   "issuer": "ISC2",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 45,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 15,
+   "variants": [],
+   "creditRules_ar": [
+    "كلها من المجموعة أ",
+    "يقترحون 15 في السنة"
+   ],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 50,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "لك 90 يوم بعد الموعد تسجل نقاطك.",
+   "ifMissed_ar": "بعدها تتعلق العضوية سنتين كحد أعلى، ثم تنتهي.",
+   "notes_ar": [
+    "إذا عندك أكثر من شهادة من ISC2، موعدها كلها على أول شهادة أخذتها."
+   ],
+   "aliases": [
+    "isc2",
+    "امن سيبراني",
+    "امن معلومات"
+   ],
+   "sources": [
+    {
+     "title": "ISC2: سياسات الأعضاء",
+     "url": "https://www.isc2.org/policies-procedures/member-policies",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ISC2: الرسوم السنوية",
+     "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "security-plus",
+   "code": "Security+",
+   "name_ar": "الأمن السيبراني",
+   "issuer": "CompTIA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 50,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا",
+    "سيكيورتي",
+    "سكيورتي بلس"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "network-plus",
+   "code": "Network+",
+   "name_ar": "الشبكات",
+   "issuer": "CompTIA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cysa",
+   "code": "CySA+",
+   "name_ar": "تحليل الأمن السيبراني",
+   "issuer": "CompTIA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "pentest-plus",
+   "code": "PenTest+",
+   "name_ar": "اختبار الاختراق",
+   "issuer": "CompTIA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "securityx",
+   "code": "SecurityX",
+   "name_ar": "الأمن المتقدم (CASP+ سابقا)",
+   "issuer": "CompTIA",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 75,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "a-plus",
+   "code": "A+",
+   "name_ar": "الدعم التقني",
+   "issuer": "CompTIA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 20,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 75,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cloud-plus",
+   "code": "Cloud+",
+   "name_ar": "الحوسبة السحابية",
+   "issuer": "CompTIA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 50,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "linux-plus",
+   "code": "Linux+",
+   "name_ar": "لينكس",
+   "issuer": "CompTIA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 50,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "server-plus",
+   "code": "Server+",
+   "name_ar": "الخوادم",
+   "issuer": "CompTIA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "data-plus",
+   "code": "Data+",
+   "name_ar": "تحليل البيانات",
+   "issuer": "CompTIA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 20,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 75,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "project-plus",
+   "code": "Project+",
+   "name_ar": "إدارة المشاريع",
+   "issuer": "CompTIA",
+   "field": "المشاريع والتغيير",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "CEU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم التجديد",
+     "amount": 150,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "وحدات تعليم، أو اختبار النسخة الأحدث، أو شهادة أعلى من CompTIA.",
+   "grace_ar": "لك 30 يوم تدفع أو ترفع وحدات جمعتها قبل الموعد.",
+   "ifMissed_ar": "تنتهي، وترجع لها باختبار النسخة الأحدث.",
+   "notes_ar": [],
+   "aliases": [
+    "comptia",
+    "كومبتيا"
+   ],
+   "sources": [
+    {
+     "title": "CompTIA: الوحدات المطلوبة",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: رسوم التجديد",
+     "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "CompTIA: سياسة التجديد",
+     "url": "https://www.comptia.org/en-us/resources/test-policies/continuing-education-policies/certification-renewal-policy/",
+     "copyDate": "2026-10-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccna",
+   "code": "CCNA",
+   "name_ar": "شبكات سيسكو، المستوى المشارك",
+   "issuer": "Cisco",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "دليل سيسكو ما يذكر رسوم للتجديد بالنقاط. الاختبارات والدورات بسعرها.",
+   "howToRenew_ar": "نقاط تعليم مستمر، أو اختبار. وتجديد شهادة أعلى يجدد اللي تحتها.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنتهي، وتعيد متطلبات الشهادة كاملة.",
+   "notes_ar": [],
+   "aliases": [
+    "سيسكو",
+    "cisco",
+    "شبكات"
+   ],
+   "sources": [
+    {
+     "title": "Cisco: دليل التعليم المستمر",
+     "url": "https://www.cisco.com/c/dam/en_us/training-events/certifications/continuing-education-portal-guide.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Cisco: سياسات الشهادات",
+     "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/policies.html",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccnp",
+   "code": "CCNP",
+   "name_ar": "شبكات سيسكو، المستوى الاحترافي",
+   "issuer": "Cisco",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 80,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "دليل سيسكو ما يذكر رسوم للتجديد بالنقاط. الاختبارات والدورات بسعرها.",
+   "howToRenew_ar": "نقاط تعليم مستمر، أو اختبار. وتجديد شهادة أعلى يجدد اللي تحتها.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنتهي، وتعيد متطلبات الشهادة كاملة.",
+   "notes_ar": [],
+   "aliases": [
+    "سيسكو",
+    "cisco",
+    "شبكات"
+   ],
+   "sources": [
+    {
+     "title": "Cisco: دليل التعليم المستمر",
+     "url": "https://www.cisco.com/c/dam/en_us/training-events/certifications/continuing-education-portal-guide.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Cisco: سياسات الشهادات",
+     "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/policies.html",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccie",
+   "code": "CCIE",
+   "name_ar": "خبير سيسكو",
+   "issuer": "Cisco",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 120,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "دليل سيسكو ما يذكر رسوم للتجديد بالنقاط. الاختبارات والدورات بسعرها.",
+   "howToRenew_ar": "نقاط تعليم مستمر، أو اختبار. وتجديد شهادة أعلى يجدد اللي تحتها.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنتهي، وتعيد متطلبات الشهادة كاملة.",
+   "notes_ar": [],
+   "aliases": [
+    "سيسكو",
+    "cisco",
+    "شبكات"
+   ],
+   "sources": [
+    {
+     "title": "Cisco: دليل التعليم المستمر",
+     "url": "https://www.cisco.com/c/dam/en_us/training-events/certifications/continuing-education-portal-guide.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Cisco: سياسات الشهادات",
+     "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/policies.html",
+     "copyDate": "2026-10-27",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ceh",
+   "code": "CEH",
+   "name_ar": "الهاكر الأخلاقي",
+   "issuer": "EC-Council",
+   "field": "الأمن السيبراني والشبكات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 120,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "رسوم سنوية",
+     "amount": 80,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "نقاط ورسوم سنوية.",
+   "grace_ar": "",
+   "ifMissed_ar": "تتعلق الشهادة ولك 12 شهر تصلحها، وبعدها تنسحب وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "هاكر",
+    "ec council",
+    "امن سيبراني"
+   ],
+   "sources": [
+    {
+     "title": "دليل CEH الإصدار 7.3، سبتمبر 2026",
+     "url": "https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ms-role",
+   "code": "Microsoft Associate / Expert",
+   "name_ar": "شهادات الأدوار، مثل PL-300 وAZ-104",
+   "issuer": "Microsoft",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد سنة من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "التجديد",
+     "amount": 0,
+     "currency": "USD",
+     "per_ar": "كل سنة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "اختبار تجديد أونلاين مجاني على Microsoft Learn. يفتح لك قبل الموعد بستة أشهر، وتعيده كم ما تبي.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما فيه مهلة. إذا فات الموعد ترجع للاختبار الأصلي.",
+   "notes_ar": [
+    "إذا جددت بدري، تنزاد السنة على تاريخ الانتهاء نفسه وما يضيع عليك شي."
+   ],
+   "aliases": [
+    "مايكروسوفت",
+    "azure",
+    "ازور",
+    "power bi",
+    "باور بي اي",
+    "pl-300",
+    "az-104",
+    "az-204",
+    "az-305",
+    "dp-600"
+   ],
+   "sources": [
+    {
+     "title": "Microsoft: تجديد الشهادات",
+     "url": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+     "copyDate": "2026-12-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Microsoft: أسئلة التجديد",
+     "url": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification-faq",
+     "copyDate": "2026-12-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ms-fund",
+   "code": "Microsoft Fundamentals",
+   "name_ar": "الأساسيات، مثل AZ-900 وAI-900",
+   "issuer": "Microsoft",
+   "field": "التقنية والبيانات",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "شهادات الأساسيات ما تنتهي وما فيها تجديد.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "مايكروسوفت",
+    "azure",
+    "az-900",
+    "ai-900",
+    "dp-900",
+    "pl-900",
+    "sc-900",
+    "ازور"
+   ],
+   "sources": [
+    {
+     "title": "Microsoft: تجديد الشهادات",
+     "url": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+     "copyDate": "2026-12-26",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "Microsoft: أسئلة التجديد",
+     "url": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification-faq",
+     "copyDate": "2026-12-26",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "mos",
+   "code": "MOS",
+   "name_ar": "مايكروسوفت أوفيس",
+   "issuer": "Certiport",
+   "field": "التقنية والبيانات",
+   "rule": "mos",
+   "n": 5,
+   "cyc": 5,
+   "firstCycleYears": 5,
+   "cycleYears": 5,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 5 سنوات، واللي قبل 23 سبتمبر 2025 ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما هي مذكورة.",
+   "howToRenew_ar": "تجديد أونلاين يفتح قبل الموعد بستة أشهر، ويمددها 3 سنوات لمرة واحدة. يبدأ من مارس 2030.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما هو مكتوب في الصفحة اللي قريناها.",
+   "notes_ar": [
+    "اللي قبل 23 سبتمبر 2025 ما تنتهي."
+   ],
+   "aliases": [
+    "excel",
+    "word",
+    "اوفيس",
+    "اكسل",
+    "microsoft office specialist"
+   ],
+   "sources": [
+    {
+     "title": "Certiport: مدة الشهادات",
+     "url": "https://certiport.pearsonvue.com/Educator-resources/Exam-policies/Certification-expiration.aspx",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ic3",
+   "code": "IC3",
+   "name_ar": "أساسيات الحاسب والإنترنت",
+   "issuer": "Certiport",
+   "field": "التقنية والبيانات",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ما تنتهي.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "اي سي ثري",
+    "حاسب"
+   ],
+   "sources": [
+    {
+     "title": "Certiport: مدة الشهادات",
+     "url": "https://certiport.pearsonvue.com/Educator-resources/Exam-policies/Certification-expiration.aspx",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "aws-cp",
+   "code": "AWS Cloud Practitioner",
+   "name_ar": "أساسيات سحابة أمازون",
+   "issuer": "AWS",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "سعر الاختبار حسب المستوى. وفي حسابك قسيمة خصم 50% لأغلب الاختبارات.",
+   "howToRenew_ar": "لعبة Cloud Quest بدون اختبار وبدون رسوم، أو الاختبار الأحدث، أو شهادة أعلى.",
+   "grace_ar": "",
+   "ifMissed_ar": "لازم تجدد قبل الموعد وهي نشطة. ما ذكروا مهلة بعده.",
+   "notes_ar": [],
+   "aliases": [
+    "امازون",
+    "سحابة"
+   ],
+   "sources": [
+    {
+     "title": "AWS: سياسة إعادة الاعتماد",
+     "url": "https://aws.amazon.com/certification/policies/recertification/",
+     "copyDate": "2026-12-22",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "AWS: طرق التجديد",
+     "url": "https://aws.amazon.com/certification/recertification/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "aws-other",
+   "code": "AWS Associate / Professional",
+   "name_ar": "باقي شهادات أمازون السحابية",
+   "issuer": "AWS",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "سعر الاختبار حسب المستوى. وفي حسابك قسيمة خصم 50% لأغلب الاختبارات.",
+   "howToRenew_ar": "الاختبار الأحدث، أو شهادة أعلى في نفس المسار. الساعات ما تنفع هنا.",
+   "grace_ar": "",
+   "ifMissed_ar": "لازم تجدد قبل الموعد وهي نشطة. ما ذكروا مهلة بعده.",
+   "notes_ar": [],
+   "aliases": [
+    "امازون",
+    "سحابة",
+    "solutions architect",
+    "developer",
+    "ai practitioner"
+   ],
+   "sources": [
+    {
+     "title": "AWS: سياسة إعادة الاعتماد",
+     "url": "https://aws.amazon.com/certification/policies/recertification/",
+     "copyDate": "2026-12-22",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "AWS: طرق التجديد",
+     "url": "https://aws.amazon.com/certification/recertification/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "gcp-pro",
+   "code": "Google Cloud Professional",
+   "name_ar": "المستوى الاحترافي",
+   "issuer": "Google Cloud",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "سعر الاختبار في صفحة كل شهادة.",
+   "howToRenew_ar": "اختبار تجديد، يفتح قبل الموعد بـ 60 يوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما ذكروا مهلة بعد الموعد.",
+   "notes_ar": [],
+   "aliases": [
+    "قوقل",
+    "جوجل",
+    "سحابة",
+    "cloud architect"
+   ],
+   "sources": [
+    {
+     "title": "Google Cloud: شروط الاختبارات",
+     "url": "https://cloud.google.com/certification/terms",
+     "copyDate": "2026-12-22",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "gcp-assoc",
+   "code": "Google Cloud Associate",
+   "name_ar": "المستوى المشارك والتأسيسي",
+   "issuer": "Google Cloud",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "سعر الاختبار في صفحة كل شهادة.",
+   "howToRenew_ar": "اختبار تجديد، يفتح قبل الموعد بـ 180 يوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما ذكروا مهلة بعد الموعد.",
+   "notes_ar": [],
+   "aliases": [
+    "قوقل",
+    "جوجل",
+    "سحابة",
+    "cloud engineer",
+    "digital leader"
+   ],
+   "sources": [
+    {
+     "title": "Google Cloud: شروط الاختبارات",
+     "url": "https://cloud.google.com/certification/terms",
+     "copyDate": "2026-12-22",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "rhcsa",
+   "code": "RHCSA / RHCE",
+   "name_ar": "مدير أنظمة ريد هات",
+   "issuer": "Red Hat",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما هي مذكورة في الصفحة.",
+   "howToRenew_ar": "تجددها قبل الموعد باختبار.",
+   "grace_ar": "",
+   "ifMissed_ar": "بعد الموعد ما تتجدد. تاخذها من الصفر.",
+   "notes_ar": [],
+   "aliases": [
+    "ريد هات",
+    "لينكس",
+    "ex200",
+    "redhat"
+   ],
+   "sources": [
+    {
+     "title": "Red Hat: الأسئلة الشائعة",
+     "url": "https://www.redhat.com/en/services/training-and-certification/faq",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "salesforce",
+   "code": "Salesforce",
+   "name_ar": "مدير النظام وباقي الشهادات",
+   "issuer": "Salesforce",
+   "field": "التقنية والبيانات",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما هي مذكورة في الجدول.",
+   "howToRenew_ar": "وحدة صيانة واحدة كل سنة. وحدة Winter 27 نزلت 10 ديسمبر 2026، وآخر موعد لها 3 ديسمبر 2027.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنتهي الشهادة. ممكن تطلب ترجيعها إذا انتهت قريب، وما هو مضمون.",
+   "notes_ar": [
+    "موعدك حسب شهادتك في جدولهم. وشهادات Foundations ما تحتاج صيانة."
+   ],
+   "aliases": [
+    "سيلز فورس",
+    "admin"
+   ],
+   "sources": [
+    {
+     "title": "Salesforce: جدول الصيانة",
+     "url": "https://help.salesforce.com/s/articleView?id=005298922&language=en_US&type=1",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "togaf",
+   "code": "TOGAF",
+   "name_ar": "معمارية المؤسسات، النسخة 9 وما بعدها",
+   "issuer": "The Open Group",
+   "field": "التقنية والبيانات",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "من النسخة 9 وما بعدها ما تنتهي. اللي تتجدد هي TOGAF 8 بس.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "توقاف",
+    "archimate",
+    "enterprise architecture"
+   ],
+   "sources": [
+    {
+     "title": "The Open Group: تجديد الشهادات",
+     "url": "https://help.opengroup.org/hc/en-us/articles/32114647061778-Certification-Renewals",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "istqb",
+   "code": "ISTQB CTFL",
+   "name_ar": "اختبار البرمجيات",
+   "issuer": "ISTQB",
+   "field": "التقنية والبيانات",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "المستوى الأساسي والمتقدم والتخصصي مدى الحياة. مستوى الخبير له قواعد ثانية.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "ctfl",
+    "اختبار برمجيات",
+    "tester"
+   ],
+   "sources": [
+    {
+     "title": "ISTQB: صلاحية الشهادات",
+     "url": "https://istqb.org/help/certifications-2/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cdmp-dama",
+   "code": "CDMP (DAMA)",
+   "name_ar": "إدارة البيانات",
+   "issuer": "DAMA",
+   "field": "التقنية والبيانات",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 1,
+   "firstCycleYears": 3,
+   "cycleYears": 1,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما هي مكتوبة في الصفحتين اللي قريناهم.",
+   "howToRenew_ar": "أول 3 سنوات ما عليك شي. بعدها كل سنة: إقرار بنشاطك المهني، وتوقيع ميثاق الأخلاق، ورسوم.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما هو مكتوب.",
+   "notes_ar": [],
+   "aliases": [
+    "بيانات",
+    "data management",
+    "داما"
+   ],
+   "sources": [
+    {
+     "title": "DAMA: أسئلة CDMP",
+     "url": "https://dama.org/cdmp-frequently-asked-questions/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "DAMA: تجديد CDMP",
+     "url": "https://dama.org/certification/cdmp-renewal-and-maintenance/",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ssbb",
+   "code": "CSSBB",
+   "name_ar": "الحزام الأسود، سيكس سيجما",
+   "issuer": "ASQ",
+   "field": "الجودة",
+   "rule": "asq",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "30 يونيو أو 31 ديسمبر، بعد 3 سنوات",
+   "credits": 18,
+   "creditUnit": "وحدة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ASQ",
+     "amount": 120,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 160,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "18 وحدة، أو تعيد الاختبار.",
+   "grace_ar": "لك 60 يوم بعد الموعد تجدد بالوحدات.",
+   "ifMissed_ar": "بعدها ما يبقى إلا الاختبار، ثم تنسحب.",
+   "notes_ar": [
+    "صفحاتهم فيها رقمين لآخر فرصة بالاختبار: 6 أشهر وسنة. اسأل ASQ إذا تأخرت."
+   ],
+   "aliases": [
+    "six sigma",
+    "black belt",
+    "سكس سيقما",
+    "حزام اسود"
+   ],
+   "sources": [
+    {
+     "title": "ASQ: إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/recertification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ASQ: أسئلة إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/faq/faq-recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cmqoe",
+   "code": "CMQ/OE",
+   "name_ar": "مدير الجودة والتميز المؤسسي",
+   "issuer": "ASQ",
+   "field": "الجودة",
+   "rule": "asq",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "30 يونيو أو 31 ديسمبر، بعد 3 سنوات",
+   "credits": 18,
+   "creditUnit": "وحدة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ASQ",
+     "amount": 120,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 160,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "18 وحدة، أو تعيد الاختبار.",
+   "grace_ar": "لك 60 يوم بعد الموعد تجدد بالوحدات.",
+   "ifMissed_ar": "بعدها ما يبقى إلا الاختبار، ثم تنسحب.",
+   "notes_ar": [
+    "صفحاتهم فيها رقمين لآخر فرصة بالاختبار: 6 أشهر وسنة. اسأل ASQ إذا تأخرت."
+   ],
+   "aliases": [
+    "جودة",
+    "تميز"
+   ],
+   "sources": [
+    {
+     "title": "ASQ: إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/recertification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ASQ: أسئلة إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/faq/faq-recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cqa",
+   "code": "CQA / CQE",
+   "name_ar": "مدقق الجودة ومهندس الجودة",
+   "issuer": "ASQ",
+   "field": "الجودة",
+   "rule": "asq",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "30 يونيو أو 31 ديسمبر، بعد 3 سنوات",
+   "credits": 18,
+   "creditUnit": "وحدة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو ASQ",
+     "amount": 120,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    },
+    {
+     "label_ar": "غير عضو",
+     "amount": 160,
+     "currency": "USD",
+     "per_ar": "كل 3 سنوات"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "18 وحدة، أو تعيد الاختبار.",
+   "grace_ar": "لك 60 يوم بعد الموعد تجدد بالوحدات.",
+   "ifMissed_ar": "بعدها ما يبقى إلا الاختبار، ثم تنسحب.",
+   "notes_ar": [
+    "صفحاتهم فيها رقمين لآخر فرصة بالاختبار: 6 أشهر وسنة. اسأل ASQ إذا تأخرت."
+   ],
+   "aliases": [
+    "جودة",
+    "auditor"
+   ],
+   "sources": [
+    {
+     "title": "ASQ: إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/recertification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ASQ: أسئلة إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/faq/faq-recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ssgb",
+   "code": "CSSGB / CSSYB",
+   "name_ar": "الحزام الأخضر والأصفر",
+   "issuer": "ASQ",
+   "field": "الجودة",
+   "rule": "none",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "ما تنتهي",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "",
+   "howToRenew_ar": "مدى الحياة، ما تحتاج تجديد.",
+   "grace_ar": "",
+   "ifMissed_ar": "",
+   "notes_ar": [],
+   "aliases": [
+    "six sigma",
+    "green belt",
+    "yellow belt",
+    "سكس سيقما",
+    "حزام اخضر"
+   ],
+   "sources": [
+    {
+     "title": "ASQ: إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/recertification",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "ASQ: أسئلة إعادة الاعتماد",
+     "url": "https://www.asq.org/cert/faq/faq-recertification",
+     "copyDate": "2026-12-28",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cphq",
+   "code": "CPHQ",
+   "name_ar": "محترف جودة الرعاية الصحية",
+   "issuer": "NAHQ",
+   "field": "الجودة",
+   "rule": "dec31",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "31 ديسمبر، بعد سنتين",
+   "credits": 30,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "عضو Standard، قبل أكتوبر",
+     "amount": 185,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    },
+    {
+     "label_ar": "غير عضو، قبل أكتوبر",
+     "amount": 273,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    },
+    {
+     "label_ar": "غير عضو، من أكتوبر إلى ديسمبر",
+     "amount": 293,
+     "currency": "USD",
+     "per_ar": "كل سنتين"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "ساعات تجمعها من 1 يناير اللي بعد اختبارك.",
+   "grace_ar": "تقدر تقدّم إلى 31 يناير برسوم أعلى، بدون ما تجمع ساعات جديدة.",
+   "ifMissed_ar": "تنسحب الشهادة، وما يقبلون اعتراض على الموعد الفايت.",
+   "notes_ar": [],
+   "aliases": [
+    "جودة صحية",
+    "nahq",
+    "مستشفى"
+   ],
+   "sources": [
+    {
+     "title": "NAHQ: دليل إعادة اعتماد CPHQ لعام 2026",
+     "url": "https://cdn.nahq.org/wp-content/uploads/2022/01/2026-Candidate-Recertification-Handbook_V.2026.6.pdf",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cinp",
+   "code": "CInP",
+   "name_ar": "محترف الابتكار المعتمد",
+   "issuer": "GInI",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 45,
+   "creditUnit": "IDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "فيه رسوم استمرار، والمبلغ ما هو مكتوب في الصفحة.",
+   "howToRenew_ar": "وحدات تقدّمها مع نموذج التجديد في آخر 6 أسابيع قبل الموعد.",
+   "grace_ar": "",
+   "ifMissed_ar": "ترجع لها بإعادة الاختبار.",
+   "notes_ar": [
+    "صفحة المساعدة فيها رقم ثاني في سطر واحد (40). أخذنا جدول الصفحة الأساسية."
+   ],
+   "aliases": [
+    "ابتكار",
+    "gini"
+   ],
+   "sources": [
+    {
+     "title": "GInI: المحافظة على الشهادة",
+     "url": "https://gini.org/Certification/maintain-your-certificate",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "GInI: شرح وحدات IDU",
+     "url": "https://help.gini.org/portal/en/kb/articles/maintaining-your-gini-certificate-understanding-idu-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cdtp",
+   "code": "CDTP",
+   "name_ar": "محترف التفكير التصميمي",
+   "issuer": "GInI",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 45,
+   "creditUnit": "IDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "فيه رسوم استمرار، والمبلغ ما هو مكتوب في الصفحة.",
+   "howToRenew_ar": "وحدات تقدّمها مع نموذج التجديد في آخر 6 أسابيع قبل الموعد.",
+   "grace_ar": "",
+   "ifMissed_ar": "ترجع لها بإعادة الاختبار.",
+   "notes_ar": [
+    "صفحة المساعدة فيها رقم ثاني في سطر واحد (40). أخذنا جدول الصفحة الأساسية."
+   ],
+   "aliases": [
+    "ابتكار",
+    "gini"
+   ],
+   "sources": [
+    {
+     "title": "GInI: المحافظة على الشهادة",
+     "url": "https://gini.org/Certification/maintain-your-certificate",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "GInI: شرح وحدات IDU",
+     "url": "https://help.gini.org/portal/en/kb/articles/maintaining-your-gini-certificate-understanding-idu-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cins",
+   "code": "CInS",
+   "name_ar": "استراتيجي الابتكار",
+   "issuer": "GInI",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 45,
+   "creditUnit": "IDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "فيه رسوم استمرار، والمبلغ ما هو مكتوب في الصفحة.",
+   "howToRenew_ar": "وحدات تقدّمها مع نموذج التجديد في آخر 6 أسابيع قبل الموعد.",
+   "grace_ar": "",
+   "ifMissed_ar": "ترجع لها بإعادة الاختبار.",
+   "notes_ar": [
+    "صفحة المساعدة فيها رقم ثاني في سطر واحد (40). أخذنا جدول الصفحة الأساسية."
+   ],
+   "aliases": [
+    "ابتكار",
+    "gini"
+   ],
+   "sources": [
+    {
+     "title": "GInI: المحافظة على الشهادة",
+     "url": "https://gini.org/Certification/maintain-your-certificate",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "GInI: شرح وحدات IDU",
+     "url": "https://help.gini.org/portal/en/kb/articles/maintaining-your-gini-certificate-understanding-idu-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cina",
+   "code": "CInA",
+   "name_ar": "مشارك الابتكار",
+   "issuer": "GInI",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 30,
+   "creditUnit": "IDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "فيه رسوم استمرار، والمبلغ ما هو مكتوب في الصفحة.",
+   "howToRenew_ar": "وحدات تقدّمها مع نموذج التجديد في آخر 6 أسابيع قبل الموعد.",
+   "grace_ar": "",
+   "ifMissed_ar": "ترجع لها بإعادة الاختبار.",
+   "notes_ar": [],
+   "aliases": [
+    "ابتكار",
+    "gini"
+   ],
+   "sources": [
+    {
+     "title": "GInI: المحافظة على الشهادة",
+     "url": "https://gini.org/Certification/maintain-your-certificate",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "GInI: شرح وحدات IDU",
+     "url": "https://help.gini.org/portal/en/kb/articles/maintaining-your-gini-certificate-understanding-idu-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "ccino",
+   "code": "CCInO",
+   "name_ar": "رئيس الابتكار المعتمد",
+   "issuer": "GInI",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 3,
+   "cyc": 3,
+   "firstCycleYears": 3,
+   "cycleYears": 3,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "بعد 3 سنوات من تاريخها",
+   "credits": 60,
+   "creditUnit": "IDU",
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "فيه رسوم استمرار، والمبلغ ما هو مكتوب في الصفحة.",
+   "howToRenew_ar": "وحدات تقدّمها مع نموذج التجديد في آخر 6 أسابيع قبل الموعد.",
+   "grace_ar": "",
+   "ifMissed_ar": "ترجع لها بإعادة الاختبار.",
+   "notes_ar": [],
+   "aliases": [
+    "ابتكار",
+    "gini"
+   ],
+   "sources": [
+    {
+     "title": "GInI: المحافظة على الشهادة",
+     "url": "https://gini.org/Certification/maintain-your-certificate",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    },
+    {
+     "title": "GInI: شرح وحدات IDU",
+     "url": "https://help.gini.org/portal/en/kb/articles/maintaining-your-gini-certificate-understanding-idu-requirements",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "google-ads",
+   "code": "Google Ads",
+   "name_ar": "إعلانات قوقل",
+   "issuer": "Google",
+   "field": "الابتكار والتسويق",
+   "rule": "anniv",
+   "n": 1,
+   "cyc": 1,
+   "firstCycleYears": 1,
+   "cycleYears": 1,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنة من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما هي مذكورة.",
+   "howToRenew_ar": "تعيد الاختبار على Skillshop.",
+   "grace_ar": "",
+   "ifMissed_ar": "تنتهي، وتختبر من جديد.",
+   "notes_ar": [],
+   "aliases": [
+    "قوقل",
+    "جوجل",
+    "اعلانات",
+    "تسويق رقمي"
+   ],
+   "sources": [
+    {
+     "title": "Google Ads: عن الشهادات",
+     "url": "https://support.google.com/google-ads/answer/9702955?hl=en",
+     "copyDate": "2026-12-18",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "scfhs",
+   "code": "التسجيل المهني الصحي",
+   "name_ar": "هيئة التخصصات الصحية",
+   "issuer": "SCFHS",
+   "field": "رخص سعودية",
+   "rule": "anniv",
+   "n": 2,
+   "cyc": 2,
+   "firstCycleYears": 2,
+   "cycleYears": 2,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد سنتين من تاريخها",
+   "credits": 40,
+   "creditUnit": "ساعة",
+   "creditsPerYearMinimum": null,
+   "variants": [
+    {
+     "label_ar": "فني",
+     "credits": 20
+    },
+    {
+     "label_ar": "أخصائي أو صيدلي",
+     "credits": 40
+    },
+    {
+     "label_ar": "طبيب",
+     "credits": 60
+    }
+   ],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "الرسوم والغرامة حسب فئتك في جدول الهيئة.",
+   "howToRenew_ar": "يفتح التجديد قبل الموعد بثلاثة أشهر.",
+   "grace_ar": "",
+   "ifMissed_ar": "الغرامة تبدأ بعد 31 يوم من الانتهاء. وإذا ما كملت ساعاتك، يتجدد سنة وحدة ولمرة وحدة.",
+   "notes_ar": [
+    "ساعات الاستشاري ما هي مكتوبة في الصفحة."
+   ],
+   "aliases": [
+    "ممارس بلس",
+    "ممارس صحي",
+    "طبيب",
+    "ممرض",
+    "تمريض",
+    "صيدلي",
+    "هيئة التخصصات"
+   ],
+   "sources": [
+    {
+     "title": "هيئة التخصصات الصحية: أسئلة ممارس بلس",
+     "url": "https://scfhs.org.sa/en/mumaris-faq",
+     "copyDate": "2026-12-29",
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "teacher",
+   "code": "الرخصة المهنية للمعلمين",
+   "name_ar": "هيئة تقويم التعليم والتدريب",
+   "issuer": "ETEC",
+   "field": "رخص سعودية",
+   "rule": "anniv",
+   "n": 5,
+   "cyc": 5,
+   "firstCycleYears": 5,
+   "cycleYears": 5,
+   "reset": true,
+   "renewalStartsFromCompletion": true,
+   "deadline_ar": "بعد 5 سنوات من تاريخها",
+   "credits": null,
+   "creditUnit": null,
+   "creditsPerYearMinimum": null,
+   "variants": [],
+   "creditRules_ar": [],
+   "carryOver_ar": "",
+   "fees": [
+    {
+     "label_ar": "الإصدار أو التجديد",
+     "amount": 100,
+     "currency": "SAR",
+     "per_ar": "كل 5 سنوات"
+    },
+    {
+     "label_ar": "كل جزء تعيده من الاختبار",
+     "amount": 100,
+     "currency": "SAR",
+     "per_ar": "للمرة"
+    }
+   ],
+   "feeNote_ar": "",
+   "howToRenew_ar": "تقدّم على التجديد قبل الموعد بسنة. وشروطه نفس شروط الإصدار.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما هو مكتوب في صفحة الأسئلة.",
+   "notes_ar": [],
+   "aliases": [
+    "معلم",
+    "معلمة",
+    "رخصة",
+    "قياس",
+    "تعليم"
+   ],
+   "sources": [
+    {
+     "title": "هيئة تقويم التعليم والتدريب: الأسئلة المتكررة",
+     "url": "https://etec.gov.sa/en/Pages/FAQ.aspx",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "sce",
+   "code": "الاعتماد المهني للمهندسين",
+   "name_ar": "الهيئة السعودية للمهندسين",
+   "issuer": "SCE",
+   "field": "رخص سعودية",
+   "rule": "link",
+   "n": null,
+   "cyc": null,
+   "firstCycleYears": null,
+   "cycleYears": null,
+   "reset": false,
+   "renewalStartsFromCompletion": false,
+   "deadline_ar": "مرتبطة بعضويتك أو حسابك",
+   "credits": 60,
+   "creditUnit": "نقطة",
+   "creditsPerYearMinimum": 60,
+   "variants": [
+    {
+     "label_ar": "مشارك",
+     "credits": 60
+    },
+    {
+     "label_ar": "محترف",
+     "credits": 40
+    },
+    {
+     "label_ar": "مستشار",
+     "credits": 30
+    }
+   ],
+   "creditRules_ar": [
+    "أو على 3 سنوات: 180 للمشارك، 120 للمحترف، 90 للمستشار"
+   ],
+   "carryOver_ar": "",
+   "fees": [],
+   "feeNote_ar": "ما قدرنا نقرأها من موقع الهيئة.",
+   "howToRenew_ar": "نقاط تطوير مهني كل سنة. وموعد انتهاء اعتمادك تلقاه في حسابك بالهيئة.",
+   "grace_ar": "",
+   "ifMissed_ar": "ما قدرنا نفتح صفحة الاعتماد في موقع الهيئة.",
+   "notes_ar": [],
+   "aliases": [
+    "مهندس",
+    "مهندسة",
+    "هندسة"
+   ],
+   "sources": [
+    {
+     "title": "هيئة المهندسين: دليل التطوير المهني المستمر",
+     "url": "https://www.saudieng.sa/Admin/NPDepartmentsDocs/CPD_Guide.pdf",
+     "copyDate": null,
+     "readOn": "2026-12-29"
+    }
+   ]
+  }
+ ],
+ "ruleNotPublished": [
+  {
+   "name": "CME-1 وCCO",
+   "what_we_found_ar": "صفحات الأكاديمية المالية وهيئة السوق المالية اللي قريناها ما تذكر مدة ولا تجديد. اسأل الأكاديمية."
+  },
+  {
+   "name": "CDMP من DMI",
+   "what_we_found_ar": "الموقع يقول إن نقاط التطوير تحافظ على صلاحية الشهادة، وما كتب المدة ولا العدد."
+  },
+  {
+   "name": "CIPS",
+   "what_we_found_ar": "صفحة الأسئلة تذكر 30 ساعة تطوير للوضع المعتمد Chartered، وما تذكر مصير لقب MCIPS إذا انتهت العضوية."
+  },
+  {
+   "name": "HubSpot",
+   "what_we_found_ar": "المدة تختلف من شهادة لشهادة، وصفحة المدد عندهم من 2017. التاريخ مكتوب على شهادتك."
+  }
+ ]
+}
