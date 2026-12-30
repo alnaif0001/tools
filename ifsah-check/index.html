@@ -23,7 +23,7 @@
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
 :is(h1,.h1),h2,h3,.big{font-family:Alexandria,"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:800;text-wrap:balance}
-:is(h1,.h1){font-size:clamp(42px,12.4vw,84px);line-height:1.22;letter-spacing:-.01em}h2{font-size:clamp(29px,7.6vw,46px);line-height:1.32}h3{font-size:20px;line-height:1.45}
+:is(h1,.h1){font-size:clamp(42px,12.4vw,84px);line-height:1.38;letter-spacing:-.01em}h2{font-size:clamp(29px,7.6vw,46px);line-height:1.44}h3{font-size:20px;line-height:1.45}
 :is(h1,.h1):focus,h2:focus{outline:0}
 a{color:var(--link);text-underline-offset:5px}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;text-align:start;padding:0}
@@ -244,7 +244,7 @@ let dl=null;const claude_=window.claude;
 let paste=false;const noDl=()=>{paste=true;$('csv').hidden=false;$('csv').textContent='انسخها جدول لـ Excel'};
 if(claude_?.use)claude_.use('downloads').then(d=>{if(d){dl=d;$('csv').hidden=false}else noDl()}).catch(noDl);else $('csv').hidden=false;
 $('csv').onclick=async()=>{if(paste){$('told').textContent=await put(tsv())?'انتسخ الجدول. افتح Excel والصقه في أول خانة.':'ما قدر المتصفح ينسخ. انسخ القائمة بدالها.';return}const f='فحص إفصاح الموقع.csv',t=csv();if(dl)dl.save({filename:f,data:t}).then(()=>$('told').textContent='الجدول نزل. يفتح في Excel.').catch(e=>$('told').textContent=e?.code==='declined'?'ما نزل الجدول.':'ما قدرنا ننزله هنا. انسخ القائمة بدالها.');
- else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=f;a.click()}};
+ else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=f;a.click();$('told').textContent='الجدول نزل. يفتح في Excel.'}};
 
 function boot(d){let s=d&&d.S;if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}
  if(s&&s.a&&(s.size===null||D.sizes.some(x=>x.id===s.size)))S={...S,...s};
