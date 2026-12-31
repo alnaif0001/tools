@@ -1,6 +1,6 @@
 # أدوات نايف الدريويش
 
-> أدوات عربية مجانية وبدون تسجيل: تعويض هدف للشهادات المهنية، وموعد تجديد شهادتك، وتأثير الذكاء الاصطناعي على وظيفتك، وسجل إنجازاتك، وإفصاح موقع الجمعية، والعائد الاجتماعي.
+> 26 أداة عربية مجانية وبدون تسجيل: مقابلات وسيرة ذاتية، وميزانية وادخار، وعادات وتركيز، وتعويض هدف للشهادات، وتواصل داخلي، وإفصاح الجمعيات. من نايف الدريويش.
 
 من إعداد نايف الدريويش (Naif Alduraywish)، مختص اتصال وتطوير للأفراد والمنتجات والجهات: https://blog.naifalduraywish.com/p/naif-alduraywish.html
 الأدوات مستقلة وغير رسمية. تاريخ مراجعة الأرقام ومصدر كل رقم داخل ملف كل أداة. كل الملفات تنقرأ بدون دخول.
@@ -30,3 +30,41 @@
   - النص: https://tools.naifalduraywish.com/charity-sroi/llms.txt
   - البيانات (JSON): https://tools.naifalduraywish.com/charity-sroi/sroi-data.json
   - الاستخدام: داخل الصفحة: charitySroi.calc({cost,inkind,rate,outcomes:[{what,n,v,src,years,dead,attr,disp,drop}]}). المدخلات والمعادلة في sroi-data.json.
+
+### الوظيفة والقرار
+
+- [مصفوفة القرار](https://tools.naifalduraywish.com/decision-matrix/): خياران ومعايير كثيرة؟ أعطِ كل معيار وزنه، واعرف أيهما أقرب لك. النص: https://tools.naifalduraywish.com/decision-matrix/llms.txt
+- [خطة التسعين يومًا](https://tools.naifalduraywish.com/first-90-days/): لأول وظيفة أو دور جديد: ثلاث مراحل، لكل مرحلة مهام تعلّمها وتنجزها. النص: https://tools.naifalduraywish.com/first-90-days/llms.txt
+- [جاهزية السيرة الذاتية](https://tools.naifalduraywish.com/cv-check/): تسعة بنود قبل أن ترسل سيرتك إلى أي جهة. النص: https://tools.naifalduraywish.com/cv-check/llms.txt
+- [جاهزية المقابلة](https://tools.naifalduraywish.com/interview-ready/): تسعة بنود قبل المقابلة وأثناءها وبعدها. النص: https://tools.naifalduraywish.com/interview-ready/llms.txt
+- [قصص STAR للمقابلات](https://tools.naifalduraywish.com/star-stories/): أربع خانات تحوّل تجربتك لقصة مقنعة في دقيقة: الموقف، والمهمة، والإجراء، والنتيجة. النص: https://tools.naifalduraywish.com/star-stories/llms.txt
+
+### ترتيب اليوم والمال
+
+- [مخطط الأسبوع](https://tools.naifalduraywish.com/weekly-planner/): هدفان للأسبوع فقط، ومهامك على الأيام. النص: https://tools.naifalduraywish.com/weekly-planner/llms.txt
+- [عجلة الحياة](https://tools.naifalduraywish.com/wheel-of-life/): قيّم ثمانية جوانب من حياتك من 10، وانظر إلى شكل عجلتك. النص: https://tools.naifalduraywish.com/wheel-of-life/llms.txt
+- [مصفوفة الأولويات](https://tools.naifalduraywish.com/eisenhower-matrix/): وزّع مهامك على أربعة مربعات حسب العجلة والأهمية. النص: https://tools.naifalduraywish.com/eisenhower-matrix/llms.txt
+- [ميزانية 50/30/20](https://tools.naifalduraywish.com/budget-50-30-20/): اكتب دخلك الشهري، وتظهر لك القسمة: احتياجات، ورغبات، وادخار. النص: https://tools.naifalduraywish.com/budget-50-30-20/llms.txt
+- [هدف الادخار](https://tools.naifalduraywish.com/savings-goal/): كم تحوّل كل شهر حتى تشتري ما تريد؟ النص: https://tools.naifalduraywish.com/savings-goal/llms.txt
+
+### التركيز والعادات
+
+- [متتبع العادات](https://tools.naifalduraywish.com/habit-tracker/): علّم كل يوم التزمت فيه، واعرف أضعف عادة عندك. النص: https://tools.naifalduraywish.com/habit-tracker/llms.txt
+
+### اعرف نفسك
+
+- [العوامل الخمسة الكبرى](https://tools.naifalduraywish.com/big-five/): خمس عشرة عبارة ترسم ميلك في خمسة عوامل. النص: https://tools.naifalduraywish.com/big-five/llms.txt
+- [اختبار القيم الشخصية](https://tools.naifalduraywish.com/core-values/): اختر خمس قيم من ثلاثين، ثم قيّم كم تعيش كل واحدة منها في يومك. النص: https://tools.naifalduraywish.com/core-values/llms.txt
+
+### المحتوى والظهور
+
+- [تدقيق لينكدإن](https://tools.naifalduraywish.com/linkedin-check/): تسعة بنود تكشف هل حسابك يجذب الفرص أو يمر عليه الناس بسرعة. النص: https://tools.naifalduraywish.com/linkedin-check/llms.txt
+- [بروفة أسئلة المقابلة](https://tools.naifalduraywish.com/interview-rehearsal/): اسحب سؤالًا مفاجئًا، وأجب بصوتك أو بالكتابة خلال دقيقة، ثم راجع جوابك ببنود واضحة. النص: https://tools.naifalduraywish.com/interview-rehearsal/llms.txt
+
+### فرق التواصل الداخلي
+
+- [زحمة الرسائل](https://tools.naifalduraywish.com/message-load/): كل إدارة ترسل رسالة، والموظف يستلمها كلها. شاهد أسبوعه من جواله. النص: https://tools.naifalduraywish.com/message-load/llms.txt
+- [قبل ما تعلن](https://tools.naifalduraywish.com/before-announce/): السؤال الذي تتركه بلا جواب، يجيب عنه غيرك. النص: https://tools.naifalduraywish.com/before-announce/llms.txt
+- [أين وقفت رسالتك؟](https://tools.naifalduraywish.com/message-approval/): عند من هي الآن؟ وكم يومًا أخذت كل خطوة؟ النص: https://tools.naifalduraywish.com/message-approval/llms.txt
+- [ماذا قررنا؟](https://tools.naifalduraywish.com/what-we-decided/): المحضر يكتب القرار للإدارة. اكتبه أنت للموظف. النص: https://tools.naifalduraywish.com/what-we-decided/llms.txt
+- [رحلة الموظف الحية](https://tools.naifalduraywish.com/employee-journey/): ارسم شعوره من قبل أول يوم إلى آخر يوم، ثم أصلح لحظة واحدة. النص: https://tools.naifalduraywish.com/employee-journey/llms.txt
