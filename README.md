@@ -76,10 +76,10 @@
 - [جرد الطاقة](https://tools.naifalduraywish.com/energy-audit/): ما الذي يعطيك طاقة؟ وما الذي يأخذها؟
 - [بروفة أسئلة المقابلة](https://tools.naifalduraywish.com/interview-rehearsal/): اسحب سؤالًا مفاجئًا، وأجب بصوتك أو بالكتابة خلال دقيقة، ثم راجع جوابك ببنود واضحة.
 - [جرّب المهنة](https://tools.naifalduraywish.com/try-a-job/): عِش موقفًا من يوم المهنة قبل أن تختارها.
-- [مؤشر الاحتراق الوظيفي](https://tools.naifalduraywish.com/burnout-check/): تسعة مواقف من آخر أسبوعين في عملك.
-- [ميولك المهنية](https://tools.naifalduraywish.com/career-interests/): ثمانية عشر موقفًا من الحياة.
-- [النفس الطويل](https://tools.naifalduraywish.com/staying-power/): ثمانية مواقف تبيّن كيف تتعامل مع هدف يحتاج شهورًا: هل تبقى عليه؟
-- [ثوابتك في العمل](https://tools.naifalduraywish.com/work-non-negotiables/): تخيّل أن عرضًا وظيفيًا وصلك.
+- [مؤشر الاحتراق الوظيفي](https://tools.naifalduraywish.com/burnout-check/): أين يظهر الضغط: في طاقتك، أو علاقتك بالعمل، أو إنجازك؟
+- [ميولك المهنية](https://tools.naifalduraywish.com/career-interests/): ثمانية عشر موقفًا، وتعرف أقوى ميولك والمجالات القريبة منه.
+- [النفس الطويل](https://tools.naifalduraywish.com/staying-power/): هل تبقى على هدف يحتاج شهورًا؟ وهل ترجع إليه بعد أن تتعثر؟
+- [ثوابتك في العمل](https://tools.naifalduraywish.com/work-non-negotiables/): وصلك عرض وظيفي؟ اعرف الشرط الذي لا تتنازل عنه.
 - [ميولك الأربعة](https://tools.naifalduraywish.com/four-preferences/): ستة عشر موقفًا ترسم أربعة ميول: من أين تأتي طاقتك، وما الذي تلاحظه أولًا، وكيف تقرر، وكيف ترتب أيامك.
 - [أسلوبك في العمل](https://tools.naifalduraywish.com/work-style/): اثنا عشر موقفًا من الاجتماعات والمشاريع تبيّن أسلوبك الغالب: تبادر، أو تؤثر، أو تساند، أو تدقق.
 - [ما الذي يحركك؟](https://tools.naifalduraywish.com/what-drives-you/): ثمانية عشر موقفًا صغيرًا تبيّن أي الدوافع التسعة أقوى عندك: الإتقان، أو العطاء، أو الأمان، وغيرها.
@@ -88,7 +88,7 @@
 - [كيف ترجع بعد الضغط؟](https://tools.naifalduraywish.com/bounce-back/): ستة مواقف تبيّن ما الذي يساعدك بعد يوم صعب: أن ترجع إلى يومك، أو تعدّل خطتك، أو تجد من تكلمه.
 - [الأمان النفسي في فريقك](https://tools.naifalduraywish.com/team-safety/): ستة مشاهد من فريقك تبيّن هل يستطيع الناس أن يقولوا «لا أتفق» و«أنا أخطأت» دون ثمن.
 - [عقلية النمو في مواقف](https://tools.naifalduraywish.com/growth-mindset/): ثمانية مواقف تبيّن ماذا تفعل حين يصعب عليك شيء، أو تصلك ملاحظة لا تعجبك.
-- [كيف كان أسبوعك؟](https://tools.naifalduraywish.com/week-check/): عشرة أشياء صغيرة تجعل الأسبوع طيبًا.
+- [كيف كان أسبوعك؟](https://tools.naifalduraywish.com/week-check/): عشرة أشياء تجعل الأسبوع طيبًا. أيها غاب عنك؟
 - [لماذا تؤجل؟](https://tools.naifalduraywish.com/why-you-delay/): ستة مواقف تبيّن ما الذي يوقفك: صعوبة البداية، أو المشتتات، أو انتظار الكمال.
 - [كيف تكلّم الناس؟](https://tools.naifalduraywish.com/talking-style/): ثمانية تصرفات في رسائلك وكلامك تبيّن أسلوبك: دقيق، أو مختصر، أو ودود، أو حكّاء.
 - [كيف تقود فريقك؟](https://tools.naifalduraywish.com/leading-style/): ثمانية تصرفات تبيّن أسلوبك الغالب مع فريقك: تفصّل، أو تعلّم، أو تشارك، أو تسلّم.

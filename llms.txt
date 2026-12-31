@@ -46,8 +46,8 @@
 - [قاعدة 10-10-10](https://tools.naifalduraywish.com/rule-10-10-10/): كيف ستشعر تجاه قرارك بعد عشر دقائق، وعشرة أشهر، وعشر سنوات؟ النص: https://tools.naifalduraywish.com/rule-10-10-10/llms.txt
 - [خطة تعلّم مهارة](https://tools.naifalduraywish.com/learn-a-skill/): فكك المهارة، وحدد أول 20 ساعة تدريب عملي، وتخلص من العوائق قبل أن تبدأ. النص: https://tools.naifalduraywish.com/learn-a-skill/llms.txt
 - [جرّب المهنة](https://tools.naifalduraywish.com/try-a-job/): عِش موقفًا من يوم المهنة قبل أن تختارها. النص: https://tools.naifalduraywish.com/try-a-job/llms.txt
-- [ميولك المهنية](https://tools.naifalduraywish.com/career-interests/): ثمانية عشر موقفًا من الحياة. النص: https://tools.naifalduraywish.com/career-interests/llms.txt
-- [ثوابتك في العمل](https://tools.naifalduraywish.com/work-non-negotiables/): تخيّل أن عرضًا وظيفيًا وصلك. النص: https://tools.naifalduraywish.com/work-non-negotiables/llms.txt
+- [ميولك المهنية](https://tools.naifalduraywish.com/career-interests/): ثمانية عشر موقفًا، وتعرف أقوى ميولك والمجالات القريبة منه. النص: https://tools.naifalduraywish.com/career-interests/llms.txt
+- [ثوابتك في العمل](https://tools.naifalduraywish.com/work-non-negotiables/): وصلك عرض وظيفي؟ اعرف الشرط الذي لا تتنازل عنه. النص: https://tools.naifalduraywish.com/work-non-negotiables/llms.txt
 
 ### ترتيب اليوم والمال
 
@@ -85,11 +85,11 @@
 - [أساسيات العافية](https://tools.naifalduraywish.com/daily-wellbeing/): عشر عادات بسيطة، تعلّم منها ما فعلته اليوم. النص: https://tools.naifalduraywish.com/daily-wellbeing/llms.txt
 - [تقنية فاينمان](https://tools.naifalduraywish.com/feynman-technique/): اشرح الفكرة كأنك تشرحها لطفل، وتعرف ما لم تفهمه. النص: https://tools.naifalduraywish.com/feynman-technique/llms.txt
 - [جرد الطاقة](https://tools.naifalduraywish.com/energy-audit/): ما الذي يعطيك طاقة؟ وما الذي يأخذها؟ النص: https://tools.naifalduraywish.com/energy-audit/llms.txt
-- [مؤشر الاحتراق الوظيفي](https://tools.naifalduraywish.com/burnout-check/): تسعة مواقف من آخر أسبوعين في عملك. النص: https://tools.naifalduraywish.com/burnout-check/llms.txt
-- [النفس الطويل](https://tools.naifalduraywish.com/staying-power/): ثمانية مواقف تبيّن كيف تتعامل مع هدف يحتاج شهورًا: هل تبقى عليه؟ النص: https://tools.naifalduraywish.com/staying-power/llms.txt
+- [مؤشر الاحتراق الوظيفي](https://tools.naifalduraywish.com/burnout-check/): أين يظهر الضغط: في طاقتك، أو علاقتك بالعمل، أو إنجازك؟ النص: https://tools.naifalduraywish.com/burnout-check/llms.txt
+- [النفس الطويل](https://tools.naifalduraywish.com/staying-power/): هل تبقى على هدف يحتاج شهورًا؟ وهل ترجع إليه بعد أن تتعثر؟ النص: https://tools.naifalduraywish.com/staying-power/llms.txt
 - [كيف ترجع بعد الضغط؟](https://tools.naifalduraywish.com/bounce-back/): ستة مواقف تبيّن ما الذي يساعدك بعد يوم صعب: أن ترجع إلى يومك، أو تعدّل خطتك، أو تجد من تكلمه. النص: https://tools.naifalduraywish.com/bounce-back/llms.txt
 - [عقلية النمو في مواقف](https://tools.naifalduraywish.com/growth-mindset/): ثمانية مواقف تبيّن ماذا تفعل حين يصعب عليك شيء، أو تصلك ملاحظة لا تعجبك. النص: https://tools.naifalduraywish.com/growth-mindset/llms.txt
-- [كيف كان أسبوعك؟](https://tools.naifalduraywish.com/week-check/): عشرة أشياء صغيرة تجعل الأسبوع طيبًا. النص: https://tools.naifalduraywish.com/week-check/llms.txt
+- [كيف كان أسبوعك؟](https://tools.naifalduraywish.com/week-check/): عشرة أشياء تجعل الأسبوع طيبًا. أيها غاب عنك؟ النص: https://tools.naifalduraywish.com/week-check/llms.txt
 - [لماذا تؤجل؟](https://tools.naifalduraywish.com/why-you-delay/): ستة مواقف تبيّن ما الذي يوقفك: صعوبة البداية، أو المشتتات، أو انتظار الكمال. النص: https://tools.naifalduraywish.com/why-you-delay/llms.txt
 
 ### اعرف نفسك
