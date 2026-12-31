@@ -1,6 +1,6 @@
 # أدوات نايف الدريويش
 
-> 79 أداة عربية مجانية وبدون تسجيل: مقابلات وسيرة ذاتية، وميزانية وادخار، وعادات وتركيز، وتعويض هدف للشهادات، وتواصل داخلي، وإفصاح الجمعيات. من نايف الدريويش.
+> 95 أداة عربية مجانية وبدون تسجيل: مقابلات وسيرة ذاتية، وميزانية وادخار، وعادات وتركيز، وتعويض هدف للشهادات، وتواصل داخلي، وإفصاح الجمعيات. من نايف الدريويش.
 
 من إعداد نايف الدريويش (Naif Alduraywish)، مختص اتصال وتطوير للأفراد والمنتجات والجهات: https://blog.naifalduraywish.com/p/naif-alduraywish.html
 الأدوات مستقلة وغير رسمية. تاريخ مراجعة الأرقام ومصدر كل رقم داخل ملف كل أداة. كل الملفات تنقرأ بدون دخول.
@@ -46,6 +46,8 @@
 - [قاعدة 10-10-10](https://tools.naifalduraywish.com/rule-10-10-10/): كيف ستشعر تجاه قرارك بعد عشر دقائق، وعشرة أشهر، وعشر سنوات؟ النص: https://tools.naifalduraywish.com/rule-10-10-10/llms.txt
 - [خطة تعلّم مهارة](https://tools.naifalduraywish.com/learn-a-skill/): فكك المهارة، وحدد أول 20 ساعة تدريب عملي، وتخلص من العوائق قبل أن تبدأ. النص: https://tools.naifalduraywish.com/learn-a-skill/llms.txt
 - [جرّب المهنة](https://tools.naifalduraywish.com/try-a-job/): عِش موقفًا من يوم المهنة قبل أن تختارها. النص: https://tools.naifalduraywish.com/try-a-job/llms.txt
+- [ميولك المهنية](https://tools.naifalduraywish.com/career-interests/): ثمانية عشر موقفًا من الحياة. النص: https://tools.naifalduraywish.com/career-interests/llms.txt
+- [ثوابتك في العمل](https://tools.naifalduraywish.com/work-non-negotiables/): تخيّل أن عرضًا وظيفيًا وصلك. النص: https://tools.naifalduraywish.com/work-non-negotiables/llms.txt
 
 ### ترتيب اليوم والمال
 
@@ -83,6 +85,12 @@
 - [أساسيات العافية](https://tools.naifalduraywish.com/daily-wellbeing/): عشر عادات بسيطة، تعلّم منها ما فعلته اليوم. النص: https://tools.naifalduraywish.com/daily-wellbeing/llms.txt
 - [تقنية فاينمان](https://tools.naifalduraywish.com/feynman-technique/): اشرح الفكرة كأنك تشرحها لطفل، وتعرف ما لم تفهمه. النص: https://tools.naifalduraywish.com/feynman-technique/llms.txt
 - [جرد الطاقة](https://tools.naifalduraywish.com/energy-audit/): ما الذي يعطيك طاقة؟ وما الذي يأخذها؟ النص: https://tools.naifalduraywish.com/energy-audit/llms.txt
+- [مؤشر الاحتراق الوظيفي](https://tools.naifalduraywish.com/burnout-check/): تسعة مواقف من آخر أسبوعين في عملك. النص: https://tools.naifalduraywish.com/burnout-check/llms.txt
+- [النفس الطويل](https://tools.naifalduraywish.com/staying-power/): ثمانية مواقف تبيّن كيف تتعامل مع هدف يحتاج شهورًا: هل تبقى عليه؟ النص: https://tools.naifalduraywish.com/staying-power/llms.txt
+- [كيف ترجع بعد الضغط؟](https://tools.naifalduraywish.com/bounce-back/): ستة مواقف تبيّن ما الذي يساعدك بعد يوم صعب: أن ترجع إلى يومك، أو تعدّل خطتك، أو تجد من تكلمه. النص: https://tools.naifalduraywish.com/bounce-back/llms.txt
+- [عقلية النمو في مواقف](https://tools.naifalduraywish.com/growth-mindset/): ثمانية مواقف تبيّن ماذا تفعل حين يصعب عليك شيء، أو تصلك ملاحظة لا تعجبك. النص: https://tools.naifalduraywish.com/growth-mindset/llms.txt
+- [كيف كان أسبوعك؟](https://tools.naifalduraywish.com/week-check/): عشرة أشياء صغيرة تجعل الأسبوع طيبًا. النص: https://tools.naifalduraywish.com/week-check/llms.txt
+- [لماذا تؤجل؟](https://tools.naifalduraywish.com/why-you-delay/): ستة مواقف تبيّن ما الذي يوقفك: صعوبة البداية، أو المشتتات، أو انتظار الكمال. النص: https://tools.naifalduraywish.com/why-you-delay/llms.txt
 
 ### اعرف نفسك
 
@@ -95,6 +103,10 @@
 - [قائمة الأحلام](https://tools.naifalduraywish.com/bucket-list/): اكتب أحلامك الكبيرة والصغيرة، واختر واحدًا تبدأ به هذا الشهر. النص: https://tools.naifalduraywish.com/bucket-list/llms.txt
 - [رؤيتك بعد ثلاث سنوات](https://tools.naifalduraywish.com/three-year-vision/): سطر واحد لكل مجال: كيف تريد حياتك بعد ثلاث سنوات؟ النص: https://tools.naifalduraywish.com/three-year-vision/llms.txt
 - [نافذة جوهاري](https://tools.naifalduraywish.com/johari-window/): أربع نوافذ: ما تعرفه عن نفسك ويعرفه الناس، وما لا تراه، وما تخفيه، وما لا يعرفه أحد. النص: https://tools.naifalduraywish.com/johari-window/llms.txt
+- [ميولك الأربعة](https://tools.naifalduraywish.com/four-preferences/): ستة عشر موقفًا ترسم أربعة ميول: من أين تأتي طاقتك، وما الذي تلاحظه أولًا، وكيف تقرر، وكيف ترتب أيامك. النص: https://tools.naifalduraywish.com/four-preferences/llms.txt
+- [أسلوبك في العمل](https://tools.naifalduraywish.com/work-style/): اثنا عشر موقفًا من الاجتماعات والمشاريع تبيّن أسلوبك الغالب: تبادر، أو تؤثر، أو تساند، أو تدقق. النص: https://tools.naifalduraywish.com/work-style/llms.txt
+- [ما الذي يحركك؟](https://tools.naifalduraywish.com/what-drives-you/): ثمانية عشر موقفًا صغيرًا تبيّن أي الدوافع التسعة أقوى عندك: الإتقان، أو العطاء، أو الأمان، وغيرها. النص: https://tools.naifalduraywish.com/what-drives-you/llms.txt
+- [الذكاء العاطفي في مواقف](https://tools.naifalduraywish.com/emotional-intelligence/): ثمانية مواقف يومية في أربع مهارات: تعرف شعورك، وتهدّئه، وتقرأ غيرك، وتصلح ما بينكما. النص: https://tools.naifalduraywish.com/emotional-intelligence/llms.txt
 
 ### المحتوى والظهور
 
@@ -107,6 +119,7 @@
 - [تدقيق المحتوى](https://tools.naifalduraywish.com/content-audit/): تسعة بنود تكشف هل محتواك يبني اسمك أم يضيّع جهدك. النص: https://tools.naifalduraywish.com/content-audit/llms.txt
 - [أعمدة المحتوى](https://tools.naifalduraywish.com/content-pillars/): حدد جمهورك وثلاثة أعمدة ثابتة وصيغة لكل عمود، ويخرج لك أسبوعك جاهزًا. النص: https://tools.naifalduraywish.com/content-pillars/llms.txt
 - [بروفة أسئلة المقابلة](https://tools.naifalduraywish.com/interview-rehearsal/): اسحب سؤالًا مفاجئًا، وأجب بصوتك أو بالكتابة خلال دقيقة، ثم راجع جوابك ببنود واضحة. النص: https://tools.naifalduraywish.com/interview-rehearsal/llms.txt
+- [كيف تكلّم الناس؟](https://tools.naifalduraywish.com/talking-style/): ثمانية تصرفات في رسائلك وكلامك تبيّن أسلوبك: دقيق، أو مختصر، أو ودود، أو حكّاء. النص: https://tools.naifalduraywish.com/talking-style/llms.txt
 
 ### العمل مع الناس
 
@@ -116,6 +129,9 @@
 - [تخطيط محادثة صعبة](https://tools.naifalduraywish.com/difficult-conversation/): جهّز المحادثة الصعبة، واخرج بجملتك الأولى. النص: https://tools.naifalduraywish.com/difficult-conversation/llms.txt
 - [أولويات MoSCoW](https://tools.naifalduraywish.com/moscow-priorities/): وزّع مهامك أو متطلبات مشروعك على أربع خانات: ضروري، مفضّل، ممكن، ليس الآن. النص: https://tools.naifalduraywish.com/moscow-priorities/llms.txt
 - [دائرة الامتنان والعطاء](https://tools.naifalduraywish.com/give-and-thanks/): شخص تشكره هذا الشهر، وشخص تساعده، وشخص تطلب منه. النص: https://tools.naifalduraywish.com/give-and-thanks/llms.txt
+- [أسلوبك في الخلاف](https://tools.naifalduraywish.com/conflict-style/): عشرة تصرفات وقت الخلاف تبيّن أسلوبك الغالب، ومتى ينفعك، ومتى يكلفك. النص: https://tools.naifalduraywish.com/conflict-style/llms.txt
+- [الأمان النفسي في فريقك](https://tools.naifalduraywish.com/team-safety/): ستة مشاهد من فريقك تبيّن هل يستطيع الناس أن يقولوا «لا أتفق» و«أنا أخطأت» دون ثمن. النص: https://tools.naifalduraywish.com/team-safety/llms.txt
+- [كيف تقود فريقك؟](https://tools.naifalduraywish.com/leading-style/): ثمانية تصرفات تبيّن أسلوبك الغالب مع فريقك: تفصّل، أو تعلّم، أو تشارك، أو تسلّم. النص: https://tools.naifalduraywish.com/leading-style/llms.txt
 
 ### فرق التواصل الداخلي
 
