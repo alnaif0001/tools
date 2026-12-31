@@ -11,18 +11,71 @@
 - [مخطط الأسبوع](https://tools.naifalduraywish.com/weekly-planner/): هدفان للأسبوع فقط، ومهامك على الأيام.
 - [عجلة الحياة](https://tools.naifalduraywish.com/wheel-of-life/): قيّم ثمانية جوانب من حياتك من 10، وانظر إلى شكل عجلتك.
 - [متتبع العادات](https://tools.naifalduraywish.com/habit-tracker/): علّم كل يوم التزمت فيه، واعرف أضعف عادة عندك.
+- [الأهداف والنتائج الرئيسية](https://tools.naifalduraywish.com/okr/): هدف تحته نتائج بأرقام، والتقدم يُحسب وحده.
 - [مصفوفة الأولويات](https://tools.naifalduraywish.com/eisenhower-matrix/): وزّع مهامك على أربعة مربعات حسب العجلة والأهمية.
+- [خريطة الطاقة](https://tools.naifalduraywish.com/energy-map/): أي أنشطة أسبوعك تشحنك؟ وأيها يستنزفك؟
+- [مؤقت التركيز](https://tools.naifalduraywish.com/focus-timer/): مؤقت من 15 إلى 90 دقيقة، ويحسب هدفك الأسبوعي.
+- [إيكيغاي](https://tools.naifalduraywish.com/ikigai/): اكتب أفكارك المهنية، وعلّم لكل فكرة أي الدوائر الأربع تحققها.
+- [خطط الأوديسة](https://tools.naifalduraywish.com/odyssey-plans/): ثلاث نسخ مختلفة لحياتك بعد خمس سنوات.
 - [مصفوفة القرار](https://tools.naifalduraywish.com/decision-matrix/): خياران ومعايير كثيرة؟ أعطِ كل معيار وزنه، واعرف أيهما أقرب لك.
+- [جلسة GROW مع نفسك](https://tools.naifalduraywish.com/grow-model/): الهدف، والواقع، والخيارات، والخطوة. وأنت من يجيب.
 - [خطة التسعين يومًا](https://tools.naifalduraywish.com/first-90-days/): لأول وظيفة أو دور جديد: ثلاث مراحل، لكل مرحلة مهام تعلّمها وتنجزها.
+- [نبذتك الشخصية](https://tools.naifalduraywish.com/personal-bio/): سطر للمنصات، وفقرة للتعريف، ونص للمقدّم في الفعاليات.
+- [بيت الرسائل](https://tools.naifalduraywish.com/message-house/): رسالة رئيسية في السقف، وتحتها ثلاثة أعمدة تدعمها، ولكل عمود دليل: رقم أو قصة.
+- [مقياس البراند الشخصي](https://tools.naifalduraywish.com/personal-brand-check/): اثنا عشر بندًا تكشف من أين تبدأ في بناء اسمك.
+- [عرضك في دقيقة](https://tools.naifalduraywish.com/one-minute-pitch/): خمس خانات تبني عرضًا تقوله في 60 ثانية: خطّاف، ومشكلة، وأنت، ودليل، وطلب.
+- [تحديات بدون مساعد](https://tools.naifalduraywish.com/thinking-challenges/): اسحب بطاقة، شغّل المؤقت، ونفّذ التحدي بعقلك فقط.
 - [العوامل الخمسة الكبرى](https://tools.naifalduraywish.com/big-five/): خمس عشرة عبارة ترسم ميلك في خمسة عوامل.
 - [تدقيق لينكدإن](https://tools.naifalduraywish.com/linkedin-check/): تسعة بنود تكشف هل حسابك يجذب الفرص أو يمر عليه الناس بسرعة.
 - [جاهزية السيرة الذاتية](https://tools.naifalduraywish.com/cv-check/): تسعة بنود قبل أن ترسل سيرتك إلى أي جهة.
 - [جاهزية المقابلة](https://tools.naifalduraywish.com/interview-ready/): تسعة بنود قبل المقابلة وأثناءها وبعدها.
+- [الصحة الرقمية](https://tools.naifalduraywish.com/digital-wellbeing/): تسعة بنود تكشف هل جوالك يخدمك أم أنك تخدمه.
+- [جاهزية الظهور الإعلامي](https://tools.naifalduraywish.com/media-ready/): تسعة بنود قبل أي مقابلة أو بودكاست أو منصة.
+- [تدقيق المحتوى](https://tools.naifalduraywish.com/content-audit/): تسعة بنود تكشف هل محتواك يبني اسمك أم يضيّع جهدك.
+- [تحليل SWOT الشخصي](https://tools.naifalduraywish.com/personal-swot/): قوتك وضعفك والفرص والتهديدات، وتخرج منها ثلاث جمل عملية.
+- [نموذج عملك الشخصي](https://tools.naifalduraywish.com/business-model-you/): تسعة أسئلة ترسم «مشروعك» كإنسان محترف: من تساعد، وكيف، وماذا تكسب.
+- [رسالتك الشخصية](https://tools.naifalduraywish.com/personal-mission/): أربع خانات تكتب لك رسالتك في جملتين، ترجع إليها قبل أي قرار كبير.
 - [قصص STAR للمقابلات](https://tools.naifalduraywish.com/star-stories/): أربع خانات تحوّل تجربتك لقصة مقنعة في دقيقة: الموقف، والمهمة، والإجراء، والنتيجة.
+- [هدف SMART](https://tools.naifalduraywish.com/smart-goals/): حوّل أمنيتك لهدف محدد وقابل للقياس ومرتبط بوقت.
+- [الأسباب الخمسة](https://tools.naifalduraywish.com/five-whys/): اسأل «لماذا؟» خمس مرات حتى تصل إلى السبب الجذري، لا إلى العَرَض.
+- [التشريح المسبق](https://tools.naifalduraywish.com/premortem/): تخيّل أن مشروعك فشل بعد سنة، وامنع السبب من الآن.
+- [ابدأ، توقف، استمر](https://tools.naifalduraywish.com/start-stop-continue/): مراجعة سريعة لشهرك أو مشروعك: ما الذي تبدؤه، وما الذي توقفه، وما الذي تستمر فيه.
+- [ثلاثة أشياء جيدة](https://tools.naifalduraywish.com/three-good-things/): كل مساء: ثلاثة أشياء جيدة حدثت اليوم، ولماذا حدثت.
+- [تغذية راجعة بنموذج SBI](https://tools.naifalduraywish.com/sbi-feedback/): قل ملاحظتك دون أن تجرح: الموقف، والسلوك، والأثر، ثم الطلب.
+- [تخطيط محادثة صعبة](https://tools.naifalduraywish.com/difficult-conversation/): جهّز المحادثة الصعبة، واخرج بجملتك الأولى.
+- [أعمدة المحتوى](https://tools.naifalduraywish.com/content-pillars/): حدد جمهورك وثلاثة أعمدة ثابتة وصيغة لكل عمود، ويخرج لك أسبوعك جاهزًا.
 - [اختبار القيم الشخصية](https://tools.naifalduraywish.com/core-values/): اختر خمس قيم من ثلاثين، ثم قيّم كم تعيش كل واحدة منها في يومك.
+- [دائرة التأثير](https://tools.naifalduraywish.com/circle-of-influence/): اكتب كل ما يشغلك، وصنّفه: بيدي، أو أستطيع التأثير فيه، أو خارج سيطرتي.
+- [جرد المهارات](https://tools.naifalduraywish.com/skills-inventory/): قيّم مهاراتك: كم تتقنها، وكم تستمتع بها.
 - [ميزانية 50/30/20](https://tools.naifalduraywish.com/budget-50-30-20/): اكتب دخلك الشهري، وتظهر لك القسمة: احتياجات، ورغبات، وادخار.
 - [هدف الادخار](https://tools.naifalduraywish.com/savings-goal/): كم تحوّل كل شهر حتى تشتري ما تريد؟
+- [عادات النوم](https://tools.naifalduraywish.com/sleep-habits/): اثنا عشر بندًا تكشف ما الذي يسرق نومك.
+- [روتين الصباح](https://tools.naifalduraywish.com/morning-routine/): ثلاث عادات صغيرة بعد أن تستيقظ، مرتبة بالأوقات.
+- [الكتل الزمنية](https://tools.naifalduraywish.com/time-blocking/): قسّم يومك كتلًا: كل كتلة لنوع واحد من العمل.
+- [قاعدة 1-3-5](https://tools.naifalduraywish.com/rule-1-3-5/): مهمة كبيرة واحدة، وثلاث متوسطة، وخمس صغيرة.
+- [طريقة آيفي لي](https://tools.naifalduraywish.com/ivy-lee-method/): ست مهام للغد بالترتيب، تكتبها في آخر اليوم.
+- [المراجعة السنوية](https://tools.naifalduraywish.com/year-review/): ستة أسئلة تودّع بها سنتك وتستقبل التي تليها بوضوح.
+- [عيد ميلادك الثمانين](https://tools.naifalduraywish.com/eightieth-birthday/): ماذا تتمنى أن يقول عنك أهلك وزملاؤك في ذلك اليوم؟
+- [قاعدة 10-10-10](https://tools.naifalduraywish.com/rule-10-10-10/): كيف ستشعر تجاه قرارك بعد عشر دقائق، وعشرة أشهر، وعشر سنوات؟
+- [تحليل 80/20](https://tools.naifalduraywish.com/pareto-80-20/): أي أنشطتك يجلب أغلب نتائجك؟
+- [خطة «إذا… فإني…»](https://tools.naifalduraywish.com/if-then-plan/): اربط هدفك بموقف محدد، حتى لا تتردد وقت التنفيذ.
+- [تكديس العادات](https://tools.naifalduraywish.com/habit-stacking/): اربط العادة الجديدة بعادة لا تنساها.
+- [تحسين 1% يوميًا](https://tools.naifalduraywish.com/one-percent-better/): تحسين صغير كل يوم في مهارة واحدة، وأثر التراكم.
+- [قائمة الأحلام](https://tools.naifalduraywish.com/bucket-list/): اكتب أحلامك الكبيرة والصغيرة، واختر واحدًا تبدأ به هذا الشهر.
+- [رؤيتك بعد ثلاث سنوات](https://tools.naifalduraywish.com/three-year-vision/): سطر واحد لكل مجال: كيف تريد حياتك بعد ثلاث سنوات؟
+- [نافذة جوهاري](https://tools.naifalduraywish.com/johari-window/): أربع نوافذ: ما تعرفه عن نفسك ويعرفه الناس، وما لا تراه، وما تخفيه، وما لا يعرفه أحد.
+- [المراجعة الأسبوعية](https://tools.naifalduraywish.com/weekly-review/): عشرون دقيقة في نهاية الأسبوع، حتى يبدأ الأسبوع القادم مرتبًا.
+- [التخفف](https://tools.naifalduraywish.com/declutter-checklist/): اثنا عشر بندًا تخفف فيها بيتك وجوالك وجدولك.
+- [أساسيات العافية](https://tools.naifalduraywish.com/daily-wellbeing/): عشر عادات بسيطة، تعلّم منها ما فعلته اليوم.
+- [خطة تعلّم مهارة](https://tools.naifalduraywish.com/learn-a-skill/): فكك المهارة، وحدد أول 20 ساعة تدريب عملي، وتخلص من العوائق قبل أن تبدأ.
+- [خطة القراءة](https://tools.naifalduraywish.com/reading-plan/): كم صفحة تقرأ كل يوم حتى تنهي كتب سنتك؟
+- [أولويات MoSCoW](https://tools.naifalduraywish.com/moscow-priorities/): وزّع مهامك أو متطلبات مشروعك على أربع خانات: ضروري، مفضّل، ممكن، ليس الآن.
+- [تقنية فاينمان](https://tools.naifalduraywish.com/feynman-technique/): اشرح الفكرة كأنك تشرحها لطفل، وتعرف ما لم تفهمه.
+- [لوحة كانبان شخصية](https://tools.naifalduraywish.com/personal-kanban/): لازم، وقيد التنفيذ، وخلص. ولا أكثر من ثلاث مهام معًا.
+- [دائرة الامتنان والعطاء](https://tools.naifalduraywish.com/give-and-thanks/): شخص تشكره هذا الشهر، وشخص تساعده، وشخص تطلب منه.
+- [جرد الطاقة](https://tools.naifalduraywish.com/energy-audit/): ما الذي يعطيك طاقة؟ وما الذي يأخذها؟
 - [بروفة أسئلة المقابلة](https://tools.naifalduraywish.com/interview-rehearsal/): اسحب سؤالًا مفاجئًا، وأجب بصوتك أو بالكتابة خلال دقيقة، ثم راجع جوابك ببنود واضحة.
+- [جرّب المهنة](https://tools.naifalduraywish.com/try-a-job/): عِش موقفًا من يوم المهنة قبل أن تختارها.
 - [زحمة الرسائل](https://tools.naifalduraywish.com/message-load/): كل إدارة ترسل رسالة، والموظف يستلمها كلها. شاهد أسبوعه من جواله.
 - [قبل ما تعلن](https://tools.naifalduraywish.com/before-announce/): السؤال الذي تتركه بلا جواب، يجيب عنه غيرك.
 - [أين وقفت رسالتك؟](https://tools.naifalduraywish.com/message-approval/): عند من هي الآن؟ وكم يومًا أخذت كل خطوة؟
